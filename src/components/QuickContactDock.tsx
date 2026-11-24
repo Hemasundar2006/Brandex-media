@@ -143,7 +143,8 @@ export default function QuickContactDock() {
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
         className="flex items-center gap-2.5 px-5 py-3.5 bg-brand-accent text-background-outer font-oswald text-sm font-bold uppercase tracking-wider rounded-full shadow-[0_10px_35px_rgba(196,232,109,0.35)] border border-brand-accent hover:bg-white transition-all cursor-pointer"
-        aria-label="Toggle Quick Contact Menu"
+        aria-label={isOpen ? "Close quick contact options" : "Open quick contact options"}
+        aria-expanded={isOpen}
       >
         <span className="w-2 h-2 rounded-full bg-background-center animate-pulse" />
         <span>Let&apos;s Talk</span>

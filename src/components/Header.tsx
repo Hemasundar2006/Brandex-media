@@ -133,12 +133,13 @@ export default function Header() {
         <button
           suppressHydrationWarning
           onClick={() => setMenuOpen(!menuOpen)}
-          className="lg:hidden relative z-50 p-2.5 text-white hover:text-brand-accent active:scale-90 transition-all rounded-full bg-white/5 border border-white/10 min-w-[42px] min-h-[42px] flex items-center justify-center"
+          className="lg:hidden relative z-50 inline-flex items-center gap-2 px-3 text-white hover:text-brand-accent active:scale-90 transition-all rounded-full bg-white/5 border border-white/10 min-h-[46px]"
           aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
         >
-          {menuOpen ? <X className="w-6 h-6 text-brand-accent" /> : <Menu className="w-6 h-6" />}
+          {menuOpen ? <X aria-hidden="true" className="w-5 h-5 text-brand-accent" /> : <Menu aria-hidden="true" className="w-5 h-5" />}
+          <span className="text-[11px] font-semibold uppercase tracking-[.12em]">{menuOpen ? "Close" : "Menu"}</span>
         </button>
 
         {/* Thin Scroll Progress Bar directly under the Header */}
@@ -158,17 +159,14 @@ export default function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Navigation menu"
-            className="fixed inset-0 z-40 bg-background-outer/96 backdrop-blur-2xl flex flex-col justify-between px-5 pt-24 pb-28 lg:hidden overflow-y-auto"
+            className="fixed inset-0 z-40 bg-background-outer/96 backdrop-blur-2xl flex flex-col justify-between px-6 sm:px-8 pt-28 pb-8 lg:hidden overflow-y-auto"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
             transition={{ duration: 0.3 }}
           >
             <div className="flex flex-col gap-5">
-              <span className="text-[11px] font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                // Navigation Directory
-              </span>
-              <nav className="flex flex-col gap-2" aria-label="Mobile navigation">
+              <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
                 {navLinks.map((item, i) => {
                   const isActive = pathname === item.path;
                   return (
@@ -180,7 +178,7 @@ export default function Header() {
                     >
                       <Link
                         href={item.path}
-                        className={`flex items-center justify-between text-3xl sm:text-4xl font-oswald uppercase tracking-tight transition-colors py-3 border-b border-white/10 min-h-[60px] ${isActive ? "text-brand-accent font-bold" : "text-white/80 hover:text-white"
+                        className={`flex items-center justify-between text-3xl sm:text-4xl font-oswald uppercase tracking-tight transition-colors px-4 py-5 rounded-2xl border-b border-white/10 min-h-[72px] ${isActive ? "text-brand-accent font-bold bg-white/[0.04]" : "text-white/80 hover:text-white hover:bg-white/[0.03]"
                           }`}
                         onClick={() => setMenuOpen(false)}
                         aria-current={isActive ? "page" : undefined}
@@ -194,16 +192,16 @@ export default function Header() {
               </nav>
             </div>
 
-            <div className="pt-8 border-t border-white/10 flex flex-col gap-4">
+            <div className="mt-8 pt-7 border-t border-white/10 flex flex-col gap-5">
               <Link
                 href="/contact"
                 onClick={() => setMenuOpen(false)}
-                className="w-full py-4 rounded-2xl bg-brand-accent text-background-outer font-oswald text-base uppercase tracking-widest font-bold flex items-center justify-center gap-2 shadow-[0_10px_30px_rgba(196,232,109,0.3)] min-h-[56px]"
+                className="w-full px-6 py-5 rounded-2xl bg-brand-accent text-background-outer font-oswald text-base uppercase tracking-widest font-bold flex items-center justify-center gap-3 shadow-[0_10px_30px_rgba(196,232,109,0.3)] min-h-[64px]"
               >
                 <span>Start a Project</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
-              <div className="flex flex-wrap justify-between items-center gap-2 text-xs text-white/50 font-mono">
+              <div className="flex flex-col sm:flex-row sm:justify-between items-start sm:items-center gap-2 px-1 text-xs text-white/50 font-mono">
                 <span className="break-all">teambrandexmedia@gmail.com</span>
                 <span>IND | USA</span>
               </div>

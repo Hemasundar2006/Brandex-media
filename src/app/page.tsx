@@ -11,25 +11,39 @@ import Team from "@/components/Team";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import InsightsPreview from "@/components/InsightsPreview";
 import ContactForm from "@/components/ContactForm";
-import GrowthCommand from "@/components/GrowthCommand";
 import { Sparkles, MapPin, Mail, Phone } from "lucide-react";
 
 export default function Home() {
   return (
-    <main className="w-full overflow-x-hidden">
+    <main id="main-content" className="w-full overflow-x-hidden">
       <Preloader />
 
       {/* 1. Cinematic Hero Section */}
       <Hero />
 
-      {/* 2. Unified growth engine */}
-      <GrowthCommand />
-
       {/* 3. Brand Statement & Real Metrics */}
       <IntroStatement />
 
+      {/* Real brand imagery as an editorial bridge */}
+      <section aria-label="BrandEx creative work" className="editorial-image-band">
+        <div className="editorial-image-band__copy">
+          <span className="section-kicker">From the studio</span>
+          <p>Ideas made visible.<br /><em>Brands made memorable.</em></p>
+        </div>
+        <div className="editorial-image-band__image editorial-image-band__image--one"><img src="/IMG_2201.JPG.jpeg" alt="Styled beverage product photography from a BrandEx studio shoot" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--two"><img src="/Screenshot 2026-07-15 223727.png" alt="Lifestyle campaign visual produced by BrandEx Media" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--three"><img src="/IMG_1895.JPG.jpeg" alt="Behind the scenes of a cinematic studio lighting setup" /></div>
+        <span className="editorial-image-band__index">01 — 03 &nbsp; Selected frames</span>
+      </section>
+
       {/* 3. Interactive Services Rows */}
       <Services />
+
+      <section className="creative-manifesto">
+        <div><span className="section-kicker">One team, full picture</span><h2>Make the story.<br /><em>Make it travel.</em></h2></div>
+        <p>We bring your brand from the first clear idea to the final campaign—strategy, identity, production, creators and digital growth working together.</p>
+        <a href="/services" className="manifesto-link">Explore our capabilities <span aria-hidden="true">↗</span></a>
+      </section>
 
       {/* 4. Selected Work & Asymmetric Case Studies */}
       <Work />

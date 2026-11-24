@@ -56,7 +56,7 @@ export default function Hero() {
   return (
     <section
       ref={containerRef}
-      className="hero-shell relative w-full min-h-[calc(100svh-5rem)] flex flex-col justify-between overflow-hidden pt-8"
+      className="hero-shell relative w-full min-h-[min(88svh,900px)] flex flex-col justify-between overflow-hidden pt-8"
     >
       {/* Cinematic Background Video with Parallax & Color Grading */}
       <motion.div

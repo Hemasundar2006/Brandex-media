@@ -82,7 +82,7 @@ export default function Services() {
             <div className="flex items-center gap-3 mb-4">
               <span className="w-8 h-[1.5px] bg-brand-accent" />
               <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                // Capabilities & Expertise
+                Capabilities & Expertise
               </span>
             </div>
             <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight">
@@ -218,7 +218,7 @@ export default function Services() {
         </div>
 
         {/* --- MOBILE TOUCH-FRIENDLY EXPANDABLE CARDS --- */}
-        <div className="lg:hidden flex flex-col gap-4">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:hidden">
           {services.map((svc, index) => {
             const isExpanded = mobileExpandedIndex === index;
             return (
@@ -231,25 +231,24 @@ export default function Services() {
                 <button
                   suppressHydrationWarning
                   onClick={() => setMobileExpandedIndex(isExpanded ? null : index)}
-                  className="w-full p-5 flex items-center justify-between text-left"
+                  aria-expanded={isExpanded}
+                  aria-controls={`service-details-${svc.num}`}
+                  className="w-full grid grid-cols-[2rem_minmax(0,1fr)_auto] items-center gap-3 px-4 py-5 sm:px-5 text-left min-h-20"
                 >
-                  <div className="flex items-center gap-4">
-                    <span className="font-oswald text-xl font-bold text-brand-accent">
+                    <span className="font-mono text-sm font-bold tabular-nums text-brand-accent">
                       {svc.num}
                     </span>
-                    <h3 className="font-oswald text-2xl font-bold uppercase text-white">
+                    <h3 className="min-w-0 font-oswald text-lg sm:text-xl font-bold uppercase leading-tight tracking-tight text-white [overflow-wrap:anywhere]">
                       {svc.title}
                     </h3>
-                  </div>
-                  <ChevronDown
-                    className={`w-5 h-5 text-brand-accent transition-transform duration-300 ${
-                      isExpanded ? "rotate-180" : ""
-                    }`}
-                  />
+                  <span className="inline-flex max-w-[5.25rem] shrink-0 items-center justify-end gap-1.5 text-[10px] sm:text-xs font-semibold leading-tight text-white/60">
+                    {isExpanded ? "Hide details" : "Show details"}
+                    <ChevronDown aria-hidden="true" className={`w-5 h-5 text-brand-accent transition-transform duration-300 ${isExpanded ? "rotate-180" : ""}`} />
+                  </span>
                 </button>
 
                 {isExpanded && (
-                  <div className="px-5 pb-6 pt-1 border-t border-white/10">
+                  <div id={`service-details-${svc.num}`} className="px-5 pb-6 pt-1 border-t border-white/10">
                     <div className="relative aspect-video rounded-xl overflow-hidden mb-4 shadow-lg">
                       <Image
                         src={svc.previewImage}
@@ -258,6 +257,7 @@ export default function Services() {
                         className="object-cover"
                       />
                     </div>
+                    <span className="icon-caption mb-4"><span className="status-dot" /> {svc.title} service preview</span>
                     <p className="text-sm text-foreground-muted mb-4 font-light leading-relaxed">
                       {svc.tagline}
                     </p>

@@ -64,8 +64,8 @@ export default function ScrollProgress() {
             </svg>
             <ArrowUp className="w-3 h-3 text-brand-accent absolute group-hover:-translate-y-0.5 transition-transform duration-200" />
           </div>
-          <span className="font-mono text-[11px] font-bold text-white/90 group-hover:text-brand-accent transition-colors pr-1">
-            {scrollPercent}%
+          <span className="font-mono text-[10px] font-bold uppercase tracking-wide text-white/90 group-hover:text-brand-accent transition-colors pr-1">
+            Top · {scrollPercent}%
           </span>
         </motion.button>
       )}

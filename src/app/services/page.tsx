@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowUpRight, CheckCircle2, Clapperboard, TrendingUp, MonitorSmartphone, Share2, Sparkles, Megaphone, Film } from "lucide-react";
+import Image from "next/image";
+import { ArrowUpRight, CheckCircle2 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Services & Capabilities | BrandEx Media",
@@ -14,7 +15,7 @@ export default function ServicesPage() {
       num: "01",
       slug: "content-creation",
       title: "Content Creation",
-      icon: <Sparkles className="w-6 h-6 text-brand-accent" />,
+      image: "/Screenshot 2026-07-15 223705.png",
       desc: "Visual storytelling engineered to stop the scroll. We craft high-impact brand shoots, viral reels, 3D motion graphics, and editorial product styling.",
       deliverables: ["High-Impact Brand Shoots", "Viral Cinematic Reel Making", "3D & Motion Posters", "Product Styling & Visual Sets"],
     },
@@ -22,7 +23,7 @@ export default function ServicesPage() {
       num: "02",
       slug: "social-media-management",
       title: "Social Media Management",
-      icon: <TrendingUp className="w-6 h-6 text-brand-accent" />,
+      image: "/Screenshot 2026-07-15 223720.png",
       desc: "Comprehensive channel dominance. We architect algorithmic growth strategies, manage daily engagement, and execute high-converting Meta ad campaigns.",
       deliverables: ["Daily Algorithmic Engagement", "Meta Ad Running & Retargeting", "Profile Grid Architecture", "Organic Community Growth"],
     },
@@ -30,7 +31,7 @@ export default function ServicesPage() {
       num: "03",
       slug: "branding-and-identity",
       title: "Branding & Identity",
-      icon: <Megaphone className="w-6 h-6 text-brand-accent" />,
+      image: "/IMG_1710.PNG",
       desc: "Transforming ambitious businesses into iconic brands. We build visual identities, brand guidelines, bespoke typography, and high-converting marketing collateral.",
       deliverables: ["Brand Identity & Visual System", "High-Converting Brand Creatives", "Typography & Color Architecture", "Comprehensive Brand Guidelines"],
     },
@@ -38,7 +39,7 @@ export default function ServicesPage() {
       num: "04",
       slug: "digital-marketing",
       title: "Digital Marketing",
-      icon: <TrendingUp className="w-6 h-6 text-brand-accent" />,
+      image: "/IMG_2201.JPG.jpeg",
       desc: "Data-driven performance campaigns that generate measurable ROI. Precision audience segmentation, conversion funnels, and paid media management.",
       deliverables: ["Full Meta & Google Ads Execution", "Audience Funnel Optimization", "Conversion Rate Optimization", "Transparent ROI Reporting"],
     },
@@ -46,7 +47,7 @@ export default function ServicesPage() {
       num: "05",
       slug: "influencer-marketing",
       title: "Influencer Marketing",
-      icon: <Share2 className="w-6 h-6 text-brand-accent" />,
+      image: "/influencers/creator-fashion-male.jpeg",
       desc: "Connecting brands with trusted creators. We curate tiered influencer rosters, direct authentic campaigns, and track real conversion attribution.",
       deliverables: ["Tiered Creator Curation", "Influencer Account Management", "Campaign Creative Direction", "Tracking & Attribution Analytics"],
     },
@@ -54,7 +55,7 @@ export default function ServicesPage() {
       num: "06",
       slug: "web-development",
       title: "Web Development",
-      icon: <MonitorSmartphone className="w-6 h-6 text-brand-accent" />,
+      image: "/web-development-service.jpg",
       desc: "Modern Next.js web experiences built for blistering speed, aesthetic immersion, and maximum commercial conversions.",
       deliverables: ["Custom Next.js & React Architectures", "Modern 2026 Responsive Experiences", "Technical SEO Optimization", "Headless CMS Integration"],
     },
@@ -62,7 +63,7 @@ export default function ServicesPage() {
       num: "07",
       slug: "video-production",
       title: "Commercial Production",
-      icon: <Film className="w-6 h-6 text-brand-accent" />,
+      image: "/Screenshot 2026-07-15 223727.png",
       desc: "Cinema-grade studio and location filmmaking. We bring lifestyle narratives to life with professional camera choreography, lighting, and sound.",
       deliverables: ["Lifestyle & Model Shoots", "Commercial Video Advertisements", "Cinematic Brand Showreels", "Professional Color Grading & Audio"],
     },
@@ -99,17 +100,22 @@ export default function ServicesPage() {
             <Link
               key={svc.slug}
               href={`/services/${svc.slug}`}
-              className="glass-panel p-8 sm:p-10 rounded-3xl border border-white/10 hover:border-brand-accent/50 transition-all duration-400 flex flex-col justify-between group cursor-pointer relative overflow-hidden"
+              className="glass-panel rounded-3xl border border-white/10 hover:border-brand-accent/50 transition-all duration-400 flex flex-col justify-between group cursor-pointer relative overflow-hidden"
             >
-              <div>
-                <div className="flex items-center justify-between mb-8">
-                  <div className="w-12 h-12 rounded-2xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center group-hover:bg-brand-accent/20 transition-colors">
-                    {svc.icon}
-                  </div>
-                  <span className="font-mono text-sm text-brand-accent font-bold tracking-widest">
-                    {svc.num}
-                  </span>
-                </div>
+              <div className="relative aspect-[16/10] w-full overflow-hidden">
+                <Image
+                  src={svc.image}
+                  alt={`${svc.title} work by BrandEx Media`}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+                <span className="absolute left-4 top-4 rounded-full bg-black/65 px-3 py-1.5 font-mono text-xs font-bold tracking-widest text-white backdrop-blur-sm">
+                  {svc.num}
+                </span>
+              </div>
+
+              <div className="flex flex-1 flex-col p-6 sm:p-8">
 
                 <h2 className="font-oswald text-3xl font-bold uppercase text-white group-hover:text-brand-accent transition-colors mb-3">
                   {svc.title}
@@ -127,11 +133,10 @@ export default function ServicesPage() {
                     </div>
                   ))}
                 </div>
-              </div>
-
               <div className="pt-8 flex items-center justify-between text-xs font-oswald uppercase tracking-widest text-brand-accent font-bold group-hover:text-white transition-colors">
                 <span>View Discipline Details</span>
                 <ArrowUpRight className="w-4 h-4 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              </div>
               </div>
             </Link>
           ))}

@@ -5,8 +5,9 @@ export const metadata = {
 
 export default function PrivacyPolicyPage() {
   return (
-    <main className="w-full max-w-4xl mx-auto px-6 py-20 min-h-[80vh]">
-      <h1 className="text-4xl md:text-5xl font-bold text-white mb-8">Privacy Policy</h1>
+    <main className="page-shell w-full max-w-5xl mx-auto px-6 py-24 md:py-32">
+      <p className="section-kicker mb-4">BrandEx Media · Your information</p>
+      <h1 className="section-title text-white mb-8">Privacy Policy</h1>
       <div className="prose prose-invert prose-brand text-foreground-muted">
         <p>Last updated: [Date]</p>
         

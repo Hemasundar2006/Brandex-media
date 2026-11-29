@@ -55,97 +55,90 @@ export default function Header() {
   }, [menuOpen]);
 
   const navLinks = [
-    { name: "Work", path: "/portfolio" },
-    { name: "Services", path: "/services" },
     { name: "About", path: "/about" },
-    { name: "Insights", path: "/insights" },
-    { name: "Pricing", path: "/pricing" },
-    { name: "Contact", path: "/contact" },
+    { name: "Services", path: "/services" },
+    { name: "Works", path: "/portfolio" },
+    { name: "FAQ", path: "/faq" },
+    { name: "Book Demo", path: "/contact" },
   ];
 
   return (
     <>
       <motion.header
-        className={`fixed left-1/2 top-3 z-50 flex w-[calc(100%-1.5rem)] max-w-[1440px] -translate-x-1/2 items-center justify-between rounded-full border px-4 transition-all duration-300 md:px-5 ${scrolled
-          ? "border-white/12 bg-background-outer/88 py-2.5 shadow-2xl shadow-black/40 backdrop-blur-2xl"
-          : "border-white/10 bg-background-outer/45 py-3 backdrop-blur-xl"
-          }`}
-        initial={{ y: -100, opacity: 0 }}
+        className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-300 ${
+          scrolled
+            ? "bg-[#070A07]/95 border-b border-white/10 py-3.5 backdrop-blur-md"
+            : "bg-transparent py-5"
+        }`}
+        initial={{ y: -60, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       >
-        {/* BrandEx Logo */}
-        <Link href="/" title="BrandEx Media Home" className="flex items-center gap-3 group cursor-pointer">
-          <div className="flex flex-col items-start relative">
-            <div className="relative w-24 h-8 md:w-32 md:h-9 flex items-center">
+        <div className="w-full max-w-[1440px] mx-auto px-6 sm:px-10 md:px-16 flex items-center justify-between">
+          {/* BrandEx Logo */}
+          <Link href="/" title="BrandEx Media Home" className="inline-flex flex-col items-end group cursor-pointer">
+            <div className="relative w-28 h-7 md:w-32 md:h-8 flex items-center">
               <Image
                 src="/IMG_6459.PNG"
                 alt="BrandEx Media"
                 fill
                 priority
-                className="object-contain transition-transform duration-300 group-hover:scale-105"
+                className="object-contain object-left transition-transform duration-300 group-hover:scale-105"
                 sizes="(max-width: 768px) 112px, 144px"
               />
             </div>
-          </div>
-        </Link>
-
-        {/* Desktop Navigation Links */}
-        <nav
-          className="hidden lg:flex items-center gap-7 rounded-full px-6 py-2"
-          aria-label="Primary navigation"
-        >
-          {navLinks.map((item) => {
-            const isActive = pathname === item.path;
-            return (
-              <Link
-                key={item.name}
-                href={item.path}
-                className={`relative text-[11px] uppercase tracking-[.16em] font-semibold transition-colors py-1 ${isActive ? "text-brand-accent font-bold" : "text-white/60 hover:text-white"
-                  }`}
-                aria-current={isActive ? "page" : undefined}
-              >
-                <span>{item.name}</span>
-                {isActive && (
-                  <motion.span
-                    layoutId="activeNavIndicator"
-                    className="absolute -bottom-1 left-0 right-0 h-px bg-brand-accent rounded-full"
-                    transition={{ type: "spring", stiffness: 350, damping: 30 }}
-                  />
-                )}
-              </Link>
-            );
-          })}
-        </nav>
-
-        {/* Right Desktop CTA */}
-        <div className="hidden lg:flex items-center gap-4">
-          <Link
-            href="/contact"
-            className="group relative inline-flex min-h-10 items-center gap-2.5 overflow-hidden rounded-full bg-brand-accent px-5 py-2 text-[10px] font-bold uppercase tracking-[.16em] text-background-outer transition-all duration-300 hover:bg-white hover:shadow-[0_0_25px_rgba(196,232,109,0.3)] active:scale-95"
-          >
-            <span>Let&apos;s Talk</span>
-            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+            <span className="text-[7px] md:text-[7.5px] font-mono uppercase tracking-[0.2em] text-brand-accent/90 font-semibold leading-none mt-0.5 pr-1">
+              IND | USA
+            </span>
           </Link>
+
+          {/* Desktop Navigation Links */}
+          <nav
+            className="hidden md:flex items-center gap-8"
+            aria-label="Primary navigation"
+          >
+            {navLinks.map((item) => {
+              const isActive = pathname === item.path;
+              return (
+                <Link
+                  key={item.name}
+                  href={item.path}
+                  className={`relative text-[11px] uppercase tracking-[.18em] font-semibold transition-colors py-1 ${
+                    isActive ? "text-brand-accent" : "text-white/85 hover:text-brand-accent"
+                  }`}
+                  aria-current={isActive ? "page" : undefined}
+                >
+                  <span>{item.name}</span>
+                  {isActive && (
+                    <motion.span
+                      layoutId="activeNavIndicator"
+                      className="absolute -bottom-0.5 left-0 right-0 h-px bg-brand-accent"
+                      transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                    />
+                  )}
+                </Link>
+              );
+            })}
+          </nav>
+
+          {/* Mobile Hamburger Toggle */}
+          <button
+            suppressHydrationWarning
+            onClick={() => setMenuOpen(!menuOpen)}
+            className="md:hidden relative z-50 inline-flex items-center gap-2 px-3 py-2 text-white hover:text-brand-accent transition-colors rounded-lg border border-white/15 bg-[#070A07]/60"
+            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-menu"
+          >
+            {menuOpen ? <X aria-hidden="true" className="w-5 h-5 text-brand-accent" /> : <Menu aria-hidden="true" className="w-5 h-5" />}
+            <span className="text-[11px] font-semibold uppercase tracking-[.12em]">{menuOpen ? "Close" : "Menu"}</span>
+          </button>
         </div>
 
-        {/* Mobile Hamburger Toggle */}
-        <button
-          suppressHydrationWarning
-          onClick={() => setMenuOpen(!menuOpen)}
-          className="lg:hidden relative z-50 inline-flex items-center gap-2 px-3 text-white hover:text-brand-accent active:scale-90 transition-all rounded-full bg-white/5 border border-white/10 min-h-[46px]"
-          aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-          aria-expanded={menuOpen}
-          aria-controls="mobile-menu"
-        >
-          {menuOpen ? <X aria-hidden="true" className="w-5 h-5 text-brand-accent" /> : <Menu aria-hidden="true" className="w-5 h-5" />}
-          <span className="text-[11px] font-semibold uppercase tracking-[.12em]">{menuOpen ? "Close" : "Menu"}</span>
-        </button>
-
         {/* Thin Scroll Progress Bar directly under the Header */}
-        <div className="absolute bottom-0 left-6 right-6 h-px bg-white/[0.04] overflow-hidden pointer-events-none">
+        <div className="absolute bottom-0 left-0 right-0 h-px bg-white/[0.04] overflow-hidden pointer-events-none">
           <motion.div
-            className="h-full bg-gradient-to-r from-brand-mid via-brand-accent to-[#d8ff76] origin-left shadow-[0_0_8px_rgba(196,232,109,0.8)]"
+            className="h-full bg-brand-accent origin-left"
             style={{ scaleX }}
           />
         </div>
@@ -159,7 +152,7 @@ export default function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Navigation menu"
-            className="fixed inset-0 z-40 bg-background-outer/96 backdrop-blur-2xl flex flex-col justify-between px-6 sm:px-8 pt-28 pb-8 lg:hidden overflow-y-auto"
+            className="fixed inset-0 z-40 bg-[#070A07]/98 backdrop-blur-xl flex flex-col justify-between px-6 sm:px-8 pt-24 pb-8 md:hidden overflow-y-auto"
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}

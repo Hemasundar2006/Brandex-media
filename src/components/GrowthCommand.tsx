@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, BarChart3, Check, Radio, Sparkles, Target } from "lucide-react";
+import { ArrowUpRight, BarChart3, Check, Clapperboard, Radio, Target } from "lucide-react";
 import Link from "next/link";
 
 const signals = [
@@ -12,14 +12,13 @@ const signals = [
 
 const pillars = [
   { icon: Target, title: "Strategy", text: "A sharp market position and a growth plan tied to real business goals." },
-  { icon: Sparkles, title: "Creative", text: "Scroll-stopping films, visuals and stories produced by one in-house team." },
+  { icon: Clapperboard, title: "Creative", text: "Scroll-stopping films, visuals and stories produced by one in-house team." },
   { icon: BarChart3, title: "Performance", text: "Campaigns continuously tested, measured and scaled around what converts." },
 ];
 
 export default function GrowthCommand() {
   return (
-    <section className="relative isolate overflow-hidden border-y border-white/10 bg-[#07120b] px-4 py-20 sm:px-6 md:py-28 lg:px-8">
-      <div className="hero-grid pointer-events-none absolute inset-0 -z-10 opacity-45" />
+    <section className="relative isolate overflow-hidden border-y border-white/10 bg-[#070A07] px-4 py-20 sm:px-6 md:py-28 lg:px-8">
       <div className="mx-auto max-w-[1440px]">
         <div className="grid items-end gap-8 lg:grid-cols-[1fr_.7fr]">
           <div>

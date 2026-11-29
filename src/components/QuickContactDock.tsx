@@ -70,7 +70,7 @@ export default function QuickContactDock() {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 15 }}
             transition={{ duration: 0.25, ease: "easeOut" }}
-            className="absolute bottom-16 right-0 w-84 bg-background-outer/95 backdrop-blur-2xl border border-white/15 rounded-3xl p-5 shadow-[0_20px_50px_rgba(0,0,0,0.8),0_0_30px_rgba(196,232,109,0.15)] mb-3 overflow-hidden"
+            className="absolute bottom-16 right-0 w-84 bg-[#0C100C] border border-white/15 rounded-2xl p-5 shadow-2xl mb-3 overflow-hidden"
           >
             <div className="flex items-center justify-between pb-3 mb-3 border-b border-white/10">
               <div>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Team from "@/components/Team";
 import Link from "next/link";
-import { ArrowRight, Award, Globe, Shield, Sparkles, Target } from "lucide-react";
+import { ArrowRight, Award, Clapperboard, Globe, Shield, Target } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "About Us | BrandEx Media",
@@ -14,7 +14,7 @@ export default function AboutPage() {
     {
       title: "Uncompromising Visual Craft",
       desc: "Every frame, campaign, and digital asset is engineered with cinema-grade lighting, deliberate color grading, and razor-sharp typography.",
-      icon: <Sparkles className="w-6 h-6 text-brand-accent" />,
+      icon: <Clapperboard className="w-6 h-6 text-brand-accent" />,
     },
     {
       title: "Performance & Audience Psychology",
@@ -34,17 +34,13 @@ export default function AboutPage() {
   ];
 
   return (
-    <main className="w-full min-h-screen bg-background-outer text-white">
+    <main className="w-full min-h-screen bg-[#070A07] text-white">
       {/* Hero Section */}
-      <section className="relative w-full py-24 md:py-36 px-6 border-b border-white/5 overflow-hidden">
-        <div className="absolute top-0 right-1/4 w-[600px] h-[600px] bg-brand-mid/10 blur-[160px] pointer-events-none rounded-full" />
-        
+      <section className="relative w-full py-24 md:py-36 px-6 border-b border-white/10 overflow-hidden">
         <div className="max-w-6xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6">
-            <span className="w-2 h-2 rounded-full bg-brand-accent animate-ping" />
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-semibold">
-              // The BrandEx Origin &amp; Mission
-            </span>
+          <div className="eyebrow-chip mb-6">
+            <span className="status-dot" />
+            <span>The BrandEx Origin &amp; Mission</span>
           </div>
 
           <h1 className="font-oswald text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tight text-white mb-8 leading-[0.95]">
@@ -68,8 +64,8 @@ export default function AboutPage() {
       <section className="w-full py-28 px-6 bg-background-center/20 border-b border-white/5">
         <div className="max-w-6xl mx-auto">
           <div className="mb-16">
-            <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold block mb-2">
-              // Our Guiding Principles
+            <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold block mb-2">
+              Our Guiding Principles
             </span>
             <h2 className="font-oswald text-4xl sm:text-6xl font-bold uppercase tracking-tight text-white">
               WHAT DEFINES <span className="text-brand-accent">BRANDEX</span>

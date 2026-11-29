@@ -48,10 +48,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="w-full bg-background-outer border-t border-white/10 pt-16 md:pt-24 pb-8 md:pb-12 px-4 sm:px-6 md:px-12 relative overflow-hidden">
-      {/* Decorative Glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-5xl h-[1px] bg-gradient-to-r from-transparent via-brand-accent to-transparent opacity-50 shadow-[0_0_80px_20px_rgba(196,232,109,0.25)]" />
-
+    <footer className="w-full bg-[#070A07] border-t border-white/10 pt-16 md:pt-24 pb-8 md:pb-12 px-4 sm:px-6 md:px-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto">
         {/* Main Footer Content Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 md:pb-20 border-b border-white/10">
@@ -95,8 +92,8 @@ export default function Footer() {
 
           {/* Explore Column (2 cols) */}
           <div className="lg:col-span-2">
-            <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
-              // Explore
+            <h4 className="text-[11px] uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
+              Explore
             </h4>
             <ul className="space-y-3">
               {exploreLinks.map((item) => (
@@ -115,8 +112,8 @@ export default function Footer() {
 
           {/* Services Column (3 cols) */}
           <div className="lg:col-span-3">
-            <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
-              // Services
+            <h4 className="text-[11px] uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
+              Services
             </h4>
             <ul className="space-y-3">
               {serviceLinks.map((item) => (
@@ -135,8 +132,8 @@ export default function Footer() {
 
           {/* Connect Column (2 cols) */}
           <div className="lg:col-span-2">
-            <h4 className="font-mono text-xs uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
-              // Connect
+            <h4 className="text-[11px] uppercase tracking-[0.2em] text-brand-accent font-bold mb-6">
+              Connect
             </h4>
             <div className="flex flex-col gap-3">
               <a
@@ -201,6 +198,9 @@ export default function Footer() {
             <Link href="/faq" className="hover:text-white transition-colors">
               FAQ
             </Link>
+            <a href="/sitemap.xml" className="hover:text-white transition-colors">
+              Sitemap
+            </a>
           </div>
         </div>
       </div>

@@ -18,11 +18,14 @@ export default function TrustedBy() {
   ];
 
   return (
-    <section className="w-full py-20 bg-background-outer border-y border-white/5 relative overflow-hidden">
+    <section className="w-full py-20 bg-[#050705] border-y border-white/10 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 mb-10 text-center">
-        <span className="text-xs font-mono uppercase tracking-[0.3em] text-white/50 font-semibold">
-          TRUSTED BY AMBITIOUS BRANDS &amp; INDUSTRY LEADERS
+        <span className="text-[11px] uppercase tracking-[0.25em] text-brand-accent font-semibold block mb-2">
+          Client Portfolio
         </span>
+        <h2 className="font-oswald text-3xl sm:text-5xl font-bold uppercase text-white tracking-tight">
+          Brands We <span className="text-brand-accent">Worked With</span>
+        </h2>
       </div>
 
       {/* Infinite Smooth Scrolling Monochrome Logos */}

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowUpRight, Calendar, Clock, Sparkles } from "lucide-react";
+import { ArrowUpRight, Calendar, Clock } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Insights & Perspectives | BrandEx Media",
@@ -74,17 +74,13 @@ export default function InsightsPage() {
   ];
 
   return (
-    <main className="w-full min-h-screen bg-background-outer text-white">
+    <main className="w-full min-h-screen bg-[#070A07] text-white">
       {/* Hero Header */}
-      <section className="relative w-full py-24 md:py-36 px-6 border-b border-white/5 overflow-hidden">
-        <div className="absolute top-0 right-1/4 w-[600px] h-[600px] bg-brand-mid/10 blur-[160px] pointer-events-none rounded-full" />
-
+      <section className="relative w-full py-24 md:py-36 px-6 border-b border-white/10 overflow-hidden">
         <div className="max-w-6xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6">
-            <span className="w-2 h-2 rounded-full bg-brand-accent" />
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-semibold">
-              // Creative &amp; Marketing Intelligence
-            </span>
+          <div className="eyebrow-chip mb-6">
+            <span className="status-dot" />
+            <span>Creative &amp; Marketing Intelligence</span>
           </div>
 
           <h1 className="font-oswald text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tight text-white mb-6">

@@ -11,7 +11,7 @@ import Team from "@/components/Team";
 import TestimonialsSection from "@/components/TestimonialsSection";
 import InsightsPreview from "@/components/InsightsPreview";
 import ContactForm from "@/components/ContactForm";
-import { Sparkles, MapPin, Mail, Phone } from "lucide-react";
+import { MapPin, Mail, Phone } from "lucide-react";
 
 export default function Home() {
   return (
@@ -70,17 +70,15 @@ export default function Home() {
       <InsightsPreview />
 
       {/* 12. Structured Enquiry & Conversion Section */}
-      <section className="w-full py-28 md:py-40 bg-background-outer relative overflow-hidden border-t border-white/5" id="contact">
-        <div className="absolute top-1/2 left-1/4 w-[600px] h-[600px] bg-brand-mid/15 blur-[160px] pointer-events-none rounded-full" />
-
+      <section className="w-full py-24 md:py-36 bg-[#070A07] relative overflow-hidden border-t border-white/10" id="contact">
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             {/* Left Column: Heading & Value Proposition */}
             <div className="lg:col-span-5">
               <div className="flex items-center gap-3 mb-4">
-                <span className="w-8 h-[1.5px] bg-brand-accent" />
-                <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                  // Start a Project
+                <span className="w-6 h-px bg-brand-accent" />
+                <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+                  Start a Project
                 </span>
               </div>
               <h2 className="font-oswald text-5xl sm:text-6xl md:text-7xl font-bold uppercase tracking-tight text-white mb-6 leading-[0.95]">
@@ -90,35 +88,29 @@ export default function Home() {
                 &ldquo;Let&apos;s turn your next idea into something people remember.&rdquo;
               </p>
 
-              <div className="space-y-6 pt-6 border-t border-white/10 text-sm text-foreground-muted">
+              <div className="space-y-5 pt-6 border-t border-white/10 text-sm text-foreground-muted">
                 <div className="flex items-start gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center flex-shrink-0 text-brand-accent mt-0.5">
-                    <MapPin className="w-5 h-5" />
-                  </div>
+                  <MapPin className="w-4 h-4 text-brand-accent flex-shrink-0 mt-1" />
                   <div>
-                    <h4 className="text-white font-bold mb-1">Visakhapatnam Studio</h4>
-                    <p className="text-xs text-white/60 leading-relaxed font-mono">
+                    <h4 className="text-white font-semibold mb-1">Visakhapatnam Studio</h4>
+                    <p className="text-xs text-white/60 leading-relaxed">
                       4-61-2, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center flex-shrink-0 text-brand-accent">
-                    <Phone className="w-5 h-5" />
-                  </div>
+                <div className="flex items-start gap-4">
+                  <Phone className="w-4 h-4 text-brand-accent flex-shrink-0 mt-1" />
                   <div>
-                    <h4 className="text-white font-bold mb-0.5">Direct Lines</h4>
+                    <h4 className="text-white font-semibold mb-0.5">Direct Lines</h4>
                     <p className="text-xs text-white/60 font-mono">+91 9494835771 / +91 7995138462</p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="w-10 h-10 rounded-xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center flex-shrink-0 text-brand-accent">
-                    <Mail className="w-5 h-5" />
-                  </div>
+                <div className="flex items-start gap-4">
+                  <Mail className="w-4 h-4 text-brand-accent flex-shrink-0 mt-1" />
                   <div>
-                    <h4 className="text-white font-bold mb-0.5">Agency Desk</h4>
+                    <h4 className="text-white font-semibold mb-0.5">Agency Desk</h4>
                     <p className="text-xs text-white/60 font-mono">teambrandexmedia@gmail.com</p>
                   </div>
                 </div>
@@ -126,7 +118,7 @@ export default function Home() {
             </div>
 
             {/* Right Column: Multi-Step Interactive Form */}
-            <div className="lg:col-span-7 glass-panel p-6 sm:p-10 md:p-12 rounded-[2.5rem] border border-white/15 shadow-2xl">
+            <div className="lg:col-span-7 glass-panel p-6 sm:p-10 md:p-12 rounded-2xl">
               <ContactForm />
             </div>
           </div>

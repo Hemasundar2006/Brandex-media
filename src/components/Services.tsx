@@ -70,19 +70,15 @@ export default function Services() {
   ];
 
   return (
-    <section className="w-full py-28 md:py-40 bg-background-outer relative" id="services">
-      {/* Background Accent Gradients */}
-      <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-brand-mid/10 blur-[150px] pointer-events-none rounded-full" />
-      <div className="absolute bottom-1/4 left-0 w-[500px] h-[500px] bg-brand-center/20 blur-[150px] pointer-events-none rounded-full" />
-
+    <section className="w-full py-24 md:py-36 bg-[#070A07] relative border-t border-white/10" id="services">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24 gap-6">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-8 h-[1.5px] bg-brand-accent" />
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                Capabilities & Expertise
+              <span className="w-6 h-px bg-brand-accent" />
+              <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+                Capabilities &amp; Expertise
               </span>
             </div>
             <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight">

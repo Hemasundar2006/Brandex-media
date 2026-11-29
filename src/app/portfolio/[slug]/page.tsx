@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, CheckCircle2, Play, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Play } from "lucide-react";
 import { notFound } from "next/navigation";
 
 interface CaseStudy {
@@ -389,7 +389,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
           {/* The Challenge */}
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold block mb-3">
-              01 // The Challenge
+              01 · The Challenge
             </span>
             <h2 className="font-oswald text-3xl sm:text-4xl font-bold uppercase text-white mb-4">
               Overcoming The Plateau
@@ -402,7 +402,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
           {/* The Strategy */}
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold block mb-3">
-              02 // The Strategy
+              02 · The Strategy
             </span>
             <h2 className="font-oswald text-3xl sm:text-4xl font-bold uppercase text-white mb-4">
               BrandEx Precision Direction
@@ -415,7 +415,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
           {/* Services Used */}
           <div>
             <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold block mb-3">
-              03 // Execution Disciplines
+              03 · Execution Disciplines
             </span>
             <h2 className="font-oswald text-2xl font-bold uppercase text-white mb-4">
               Disciplines Deployed
@@ -500,8 +500,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
 
       {/* Final CTA */}
       <section className="max-w-6xl mx-auto px-6 py-24 text-center">
-        <div className="glass-panel p-10 sm:p-16 rounded-[2.5rem] border border-brand-accent/30 shadow-2xl">
-          <Sparkles className="w-12 h-12 text-brand-accent mx-auto mb-4" />
+        <div className="glass-panel p-10 sm:p-16 rounded-2xl border border-white/15">
           <h2 className="font-oswald text-4xl sm:text-6xl font-bold uppercase text-white mb-4">
             Have a project like this?
           </h2>
@@ -510,7 +509,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-brand-accent text-background-outer font-oswald text-sm uppercase tracking-widest font-bold hover:bg-white transition-all shadow-[0_0_25px_rgba(196,232,109,0.4)]"
+            className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-brand-accent text-background-outer font-oswald text-sm uppercase tracking-widest font-bold hover:bg-white transition-all"
           >
             <span>Start a Conversation</span>
             <ArrowRight className="w-4 h-4" />

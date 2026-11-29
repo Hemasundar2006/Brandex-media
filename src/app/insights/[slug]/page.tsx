@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowLeft, ArrowRight, Calendar, Clock, Share2, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, Calendar, Clock, Share2 } from "lucide-react";
 import { notFound } from "next/navigation";
 
 interface ArticleData {
@@ -189,8 +189,7 @@ export default async function InsightDetailPage({ params }: { params: Promise<{ 
 
       {/* Article CTA */}
       <section className="max-w-3xl mx-auto px-6 pb-28 pt-8 text-center border-t border-white/10">
-        <div className="glass-panel p-10 rounded-3xl border border-brand-accent/30 shadow-2xl">
-          <Sparkles className="w-10 h-10 text-brand-accent mx-auto mb-3" />
+        <div className="glass-panel p-10 rounded-2xl border border-white/15">
           <h3 className="font-oswald text-3xl font-bold uppercase text-white mb-2">
             Implement These Strategies with BrandEx
           </h3>
@@ -199,7 +198,7 @@ export default async function InsightDetailPage({ params }: { params: Promise<{ 
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(196,232,109,0.3)]"
+            className="inline-flex items-center gap-2.5 px-8 py-3.5 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-all"
           >
             <span>Start a Project</span>
             <ArrowRight className="w-4 h-4" />

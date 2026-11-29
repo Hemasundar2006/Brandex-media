@@ -77,15 +77,11 @@ export default function InfluencersPage() {
   return (
     <main className="w-full min-h-screen bg-background-outer text-white pt-24 pb-20 overflow-x-hidden">
       {/* Header */}
-      <section className="relative w-full py-20 px-6 border-b border-white/5 overflow-hidden">
-        <div className="absolute top-0 right-1/4 w-[600px] h-[600px] bg-brand-accent/10 blur-[160px] pointer-events-none rounded-full" />
-
+      <section className="relative w-full py-20 px-6 border-b border-white/10 overflow-hidden">
         <div className="max-w-6xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6">
+          <div className="eyebrow-chip mb-6">
             <Users className="w-3.5 h-3.5 text-brand-accent" />
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-semibold">
-              // BrandEx Creator Management & Influencer Roster
-            </span>
+            <span>BrandEx Creator Management &amp; Influencer Roster</span>
           </div>
 
           <h1 className="font-oswald text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tight text-white mb-6">
@@ -122,8 +118,8 @@ export default function InfluencersPage() {
       <section className="max-w-6xl mx-auto px-6 py-20">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12">
           <div>
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold block mb-2">
-              // Available for Campaigns & Collaborations
+            <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-bold block mb-2">
+              Available for Campaigns &amp; Collaborations
             </span>
             <h2 className="font-oswald text-4xl sm:text-5xl md:text-6xl font-bold uppercase text-white">
               Featured <span className="text-brand-accent">Influencers & Projects</span>
@@ -205,8 +201,8 @@ export default function InfluencersPage() {
       <section className="max-w-6xl mx-auto px-6 py-16">
         <div className="glass-panel p-8 sm:p-12 rounded-[2.5rem] border border-white/10">
           <div className="max-w-3xl">
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold block mb-3">
-              // Why BrandEx Creator Operations
+            <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-bold block mb-3">
+              Why BrandEx Creator Operations
             </span>
             <h2 className="font-oswald text-3xl sm:text-5xl font-bold uppercase text-white mb-6">
               Strategic Creator Deployment, Not Random Shouts.

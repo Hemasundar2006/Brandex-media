@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import { useState } from "react";
-import { X, Sparkles, Eye } from "lucide-react";
+import { X, Eye } from "lucide-react";
 
 interface ArchiveItem {
   src: string;
@@ -146,10 +146,10 @@ export default function Projects() {
         {/* Header & Category Filters */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 sm:mb-16 gap-6 sm:gap-8">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-accent/10 border border-brand-accent/20 mb-3">
-              <Sparkles className="w-3.5 h-3.5 text-brand-accent" />
-              <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-semibold">
-                // Visual Design & Identity Archive
+            <div className="flex items-center gap-3 mb-3">
+              <span className="w-6 h-px bg-brand-accent" />
+              <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+                Visual Design &amp; Identity Archive
               </span>
             </div>
             <h2 className="font-oswald text-4xl sm:text-6xl md:text-7xl font-bold text-white uppercase tracking-tight mb-2">

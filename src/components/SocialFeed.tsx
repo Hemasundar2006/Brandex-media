@@ -60,15 +60,15 @@ export default function SocialFeed() {
   ];
 
   return (
-    <section className="w-full py-28 md:py-40 bg-background-outer relative overflow-hidden border-t border-white/5">
+    <section className="w-full py-24 md:py-36 bg-[#070A07] relative overflow-hidden border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-8 h-[1.5px] bg-brand-accent" />
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                // Studio Feeds &amp; Reels
+              <span className="w-6 h-px bg-brand-accent" />
+              <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+                Studio Feeds &amp; Reels
               </span>
             </div>
             <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight">

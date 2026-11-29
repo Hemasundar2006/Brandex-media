@@ -43,18 +43,15 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section className="w-full py-28 md:py-40 bg-background-outer relative overflow-hidden border-t border-white/5">
-      {/* Background radial glow */}
-      <div className="absolute top-1/2 left-1/3 w-[600px] h-[600px] bg-brand-mid/10 blur-[150px] pointer-events-none rounded-full" />
-
+    <section className="w-full py-24 md:py-36 bg-[#0A0D0A] relative overflow-hidden border-t border-white/10">
       <div className="max-w-6xl mx-auto px-6 relative z-10">
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <span className="w-8 h-[1.5px] bg-brand-accent" />
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                // Client Endorsements
+              <span className="w-6 h-px bg-brand-accent" />
+              <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+                Client Endorsements
               </span>
             </div>
             <h2 className="font-oswald text-4xl sm:text-5xl md:text-7xl font-bold text-white uppercase tracking-tight">

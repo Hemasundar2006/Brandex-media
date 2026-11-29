@@ -91,7 +91,7 @@ const jsonLd = {
         {
           "@type": "Person",
           name: "Pradeep Lenka",
-          jobTitle: "Founder & Director",
+          jobTitle: "Founder & Creative Director",
         },
         {
           "@type": "Person",
@@ -156,7 +156,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         />
       </head>
       <body
-        className="min-h-full flex flex-col font-sans text-white bg-background-center cursor-default selection:bg-brand-accent selection:text-background-outer overflow-x-hidden"
+        className="min-h-full flex flex-col font-sans text-white bg-[#070A07] cursor-default selection:bg-brand-accent selection:text-background-outer overflow-x-hidden"
         suppressHydrationWarning
       >
         {/* Google Tag Manager (noscript) */}
@@ -203,7 +203,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         <ScrollProgress />
         <Header />
-        <div className="flex-grow pt-20">{children}</div>
+        <div className="flex-grow">{children}</div>
         <Footer />
         <QuickContactDock />
 

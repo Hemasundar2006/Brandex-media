@@ -28,10 +28,10 @@ export default function Team() {
   const founders = [
     {
       name: "Pradeep Lenka",
-      role: "Founder & Director",
+      role: "Founder & Creative Director",
       specialty: "Brand Strategy & Growth Systems",
       bio: "Fusing deep strategic marketing expertise with visual production to engineer high-performance brand ecosystems. Pradeep directs client brand architecture, positioning narratives, and multi-channel marketing campaigns across domestic and international markets.",
-      image: "/Screenshot 2026-07-09 011106.png",
+      image: "/pradeep-lenka.jpg",
       linkedin: "https://www.linkedin.com/company/brandex-media",
       instagram: "https://www.instagram.com/brand_exmedia/",
     },
@@ -47,29 +47,8 @@ export default function Team() {
   ];
 
   return (
-    <section className="w-full py-28 md:py-40 bg-background-outer relative overflow-hidden" id="team">
-      {/* Subtle Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[500px] bg-brand-center/25 blur-[160px] pointer-events-none rounded-full" />
-
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        {/* Section Header */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 md:mb-24 gap-6">
-          <div>
-            <div className="flex items-center gap-3 mb-4">
-              <span className="w-8 h-[1.5px] bg-brand-accent" />
-              <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-                // Executive Leadership
-              </span>
-            </div>
-            <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight">
-              THE PEOPLE <span className="text-brand-accent">BEHIND BRANDEX</span>
-            </h2>
-          </div>
-          <p className="text-foreground-muted text-base md:text-lg max-w-md font-light leading-relaxed">
-            The visionary directors uniting marketing intelligence and cinematic filmmaking to elevate modern brands.
-          </p>
-        </div>
-
+    <section className="w-full py-14 sm:py-20 bg-[#070A07] relative overflow-hidden border-t border-white/10" id="team">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
         {/* Large Editorial Founder Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {founders.map((founder, i) => (

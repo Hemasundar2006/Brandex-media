@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Check, Loader2, ArrowRight, Sparkles } from "lucide-react";
+import { Check, Loader2, ArrowRight, ShieldCheck, Calendar, Clock, Send } from "lucide-react";
 
 export default function ContactForm() {
   const [name, setName] = useState("");
@@ -13,18 +13,32 @@ export default function ContactForm() {
   const [selectedServices, setSelectedServices] = useState<string[]>(["Content Creation"]);
   const [selectedBudget, setSelectedBudget] = useState<string>("₹25,000 - ₹50,000");
   const [selectedTimeline, setSelectedTimeline] = useState<string>("Immediate (Under 2 weeks)");
+  const [preferredDate, setPreferredDate] = useState<string>("");
+  const [preferredTime, setPreferredTime] = useState<string>("11:30 AM");
   const [formState, setFormState] = useState<"idle" | "loading" | "success">("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
   const servicesOptions = [
-    "Content Creation",
-    "Social Media",
-    "Branding",
-    "Production",
-    "Influencer Marketing",
     "Digital Marketing",
-    "Website",
+    "Event Management",
+    "Production Studio",
+    "Content Creation",
+    "Social Media Marketing",
+    "Branding & Identity",
+    "Influencer Marketing",
+    "Web Development",
+    "Shivanna Creator Campaigns",
+    "Ishak Sinka & Music Video Production",
     "Other",
+  ];
+
+  const timeSlotOptions = [
+    "10:00 AM",
+    "11:30 AM",
+    "02:00 PM",
+    "04:00 PM",
+    "06:00 PM",
+    "07:30 PM",
   ];
 
   const budgetOptions = [
@@ -52,6 +66,22 @@ export default function ContactForm() {
     }
   };
 
+  const buildWhatsAppUrl = () => {
+    const summary =
+      `*New BrandEx Demo & Project Enquiry*%0A%0A` +
+      `*Name:* ${encodeURIComponent(name || "Not provided")}%0A` +
+      `*Company:* ${encodeURIComponent(company || "N/A")}%0A` +
+      `*Email:* ${encodeURIComponent(email || "Not provided")}%0A` +
+      `*Phone:* ${encodeURIComponent(phone || "Not provided")}%0A` +
+      `*Services Needed:* ${encodeURIComponent(selectedServices.join(", "))}%0A` +
+      `*Preferred Date:* ${encodeURIComponent(preferredDate || "Flexible")}%0A` +
+      `*Preferred Time:* ${encodeURIComponent(preferredTime || "Flexible")}%0A` +
+      `*Budget Range:* ${encodeURIComponent(selectedBudget)}%0A` +
+      `*Timeline:* ${encodeURIComponent(selectedTimeline)}%0A` +
+      `*Project Description:* ${encodeURIComponent(description || "Let's discuss on call.")}`;
+    return `https://wa.me/919010205771?text=${summary}`;
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setErrorMessage(null);
@@ -63,23 +93,10 @@ export default function ContactForm() {
 
     setFormState("loading");
 
-    // Format structured message for WhatsApp
-    const summary =
-      `*New BrandEx Project Enquiry*%0A%0A` +
-      `*Name:* ${encodeURIComponent(name)}%0A` +
-      `*Company:* ${encodeURIComponent(company || "N/A")}%0A` +
-      `*Email:* ${encodeURIComponent(email)}%0A` +
-      `*Phone:* ${encodeURIComponent(phone)}%0A` +
-      `*Services Needed:* ${encodeURIComponent(selectedServices.join(", "))}%0A` +
-      `*Budget Range:* ${encodeURIComponent(selectedBudget)}%0A` +
-      `*Timeline:* ${encodeURIComponent(selectedTimeline)}%0A` +
-      `*Project Description:* ${encodeURIComponent(description || "Let's discuss on call.")}`;
-
     setTimeout(() => {
       setFormState("success");
-      const whatsappUrl = `https://wa.me/919010205771?text=${summary}`;
-      window.open(whatsappUrl, "_blank");
-    }, 800);
+      window.open(buildWhatsAppUrl(), "_blank", "noopener,noreferrer");
+    }, 600);
   };
 
   return (
@@ -259,6 +276,48 @@ export default function ContactForm() {
               </div>
             </div>
 
+            {/* Step 4b: Preferred Demo Date & Time */}
+            <div>
+              <label className="block text-xs font-mono uppercase tracking-widest text-brand-accent font-bold mb-3">
+                4b. Preferred Demo Date &amp; Time
+              </label>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label htmlFor="cf-date" className="flex items-center gap-1.5 text-xs text-white/60 mb-1.5">
+                    <Calendar className="w-3.5 h-3.5 text-brand-accent" />
+                    <span>Date</span>
+                  </label>
+                  <input
+                    id="cf-date"
+                    suppressHydrationWarning
+                    type="date"
+                    value={preferredDate}
+                    onChange={(e) => setPreferredDate(e.target.value)}
+                    className="w-full bg-white/5 border border-white/10 focus:border-brand-accent rounded-xl px-4 py-3 text-white text-sm outline-none transition-colors [color-scheme:dark]"
+                  />
+                </div>
+                <div>
+                  <label htmlFor="cf-time" className="flex items-center gap-1.5 text-xs text-white/60 mb-1.5">
+                    <Clock className="w-3.5 h-3.5 text-brand-accent" />
+                    <span>Time (IST)</span>
+                  </label>
+                  <select
+                    id="cf-time"
+                    suppressHydrationWarning
+                    value={preferredTime}
+                    onChange={(e) => setPreferredTime(e.target.value)}
+                    className="w-full bg-[#0C100C] border border-white/10 focus:border-brand-accent rounded-xl px-4 py-3 text-white text-sm outline-none transition-colors"
+                  >
+                    {timeSlotOptions.map((slot) => (
+                      <option key={slot} value={slot}>
+                        {slot} IST
+                      </option>
+                    ))}
+                  </select>
+                </div>
+              </div>
+            </div>
+
             {/* Step 5: Project Vision */}
             <div>
               <label className="block text-xs font-mono uppercase tracking-widest text-brand-accent font-bold mb-3">
@@ -278,29 +337,41 @@ export default function ContactForm() {
               <p className="text-xs text-red-400 font-mono">{errorMessage}</p>
             )}
 
-            {/* Submit Button */}
-            <button
-              suppressHydrationWarning
-              type="submit"
-              disabled={formState === "loading"}
-              className="group relative w-full py-4 sm:py-5 rounded-2xl bg-brand-accent text-background-outer font-oswald text-base sm:text-lg uppercase tracking-widest font-bold flex items-center justify-center gap-3 transition-all duration-300 hover:bg-white hover:shadow-[0_0_35px_rgba(196,232,109,0.5)] active:scale-95 disabled:opacity-50 cursor-pointer"
-            >
-              {formState === "loading" ? (
-                <>
-                  <Loader2 className="w-5 h-5 animate-spin" />
-                  <span>TRANSMITTING BRIEF...</span>
-                </>
-              ) : (
-                <>
-                  <span>START A CONVERSATION</span>
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1.5 transition-transform" />
-                </>
-              )}
-            </button>
+            {/* Submit & WhatsApp Buttons */}
+            <div className="flex flex-col sm:flex-row gap-3">
+              <button
+                suppressHydrationWarning
+                type="submit"
+                disabled={formState === "loading"}
+                className="group relative flex-1 py-4 sm:py-5 rounded-2xl bg-brand-accent text-background-outer font-oswald text-base sm:text-lg uppercase tracking-widest font-bold flex items-center justify-center gap-3 transition-all duration-300 hover:bg-white active:scale-95 disabled:opacity-50 cursor-pointer"
+              >
+                {formState === "loading" ? (
+                  <>
+                    <Loader2 className="w-5 h-5 animate-spin" />
+                    <span>BOOKING DEMO...</span>
+                  </>
+                ) : (
+                  <>
+                    <span>BOOK A DEMO</span>
+                    <ArrowRight className="w-5 h-5 group-hover:translate-x-1.5 transition-transform" />
+                  </>
+                )}
+              </button>
+
+              <a
+                href={buildWhatsAppUrl()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-1 py-4 sm:py-5 rounded-2xl border border-brand-accent/50 text-brand-accent font-oswald text-base sm:text-lg uppercase tracking-widest font-bold flex items-center justify-center gap-2.5 transition-all duration-300 hover:bg-brand-accent hover:text-background-outer"
+              >
+                <Send className="w-4 h-4" />
+                <span>SEND TO WHATSAPP</span>
+              </a>
+            </div>
 
             <div className="flex items-center justify-between text-[11px] text-white/50 font-mono pt-2">
               <span className="flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-brand-accent" />
+                <ShieldCheck className="w-3.5 h-3.5 text-brand-accent" />
                 Direct founder review
               </span>
               <span>Visakhapatnam, IND &amp; USA</span>

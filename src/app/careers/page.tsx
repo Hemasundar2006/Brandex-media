@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Briefcase, MapPin, Sparkles } from "lucide-react";
+import { ArrowRight, Briefcase, MapPin } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Careers & Opportunities | BrandEx Media",
@@ -34,17 +34,13 @@ export default function CareersPage() {
   ];
 
   return (
-    <main className="w-full min-h-screen bg-background-outer text-white">
+    <main className="w-full min-h-screen bg-[#070A07] text-white">
       {/* Header */}
-      <section className="relative w-full py-20 md:py-32 px-6 border-b border-white/5 overflow-hidden">
-        <div className="absolute top-0 right-1/4 w-[600px] h-[600px] bg-brand-mid/15 blur-[160px] pointer-events-none rounded-full" />
-
+      <section className="relative w-full py-20 md:py-32 px-6 border-b border-white/10 overflow-hidden">
         <div className="max-w-6xl mx-auto relative z-10">
-          <div className="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 mb-6">
-            <span className="w-2 h-2 rounded-full bg-brand-accent animate-ping" />
-            <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-semibold">
-              // Creative Opportunities
-            </span>
+          <div className="eyebrow-chip mb-6">
+            <span className="status-dot" />
+            <span>Creative Opportunities</span>
           </div>
 
           <h1 className="font-oswald text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-bold uppercase tracking-tight text-white mb-6">
@@ -98,8 +94,7 @@ export default function CareersPage() {
         ))}
 
         {/* Spontaneous Application Box */}
-        <div className="mt-16 glass-panel p-8 sm:p-12 rounded-3xl border border-brand-accent/30 text-center">
-          <Sparkles className="w-8 h-8 text-brand-accent mx-auto mb-3" />
+        <div className="mt-16 glass-panel p-8 sm:p-12 rounded-2xl border border-white/15 text-center">
           <h3 className="font-oswald text-2xl sm:text-3xl font-bold uppercase text-white mb-2">
             Don&apos;t See Your Discipline?
           </h3>
@@ -108,7 +103,7 @@ export default function CareersPage() {
           </p>
           <a
             href="mailto:teambrandexmedia@gmail.com?subject=Spontaneous%20Portfolio%20Submission"
-            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(196,232,109,0.3)]"
+            className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-all"
           >
             <span>Send General Portfolio</span>
             <ArrowRight className="w-4 h-4" />

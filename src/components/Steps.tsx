@@ -2,7 +2,7 @@
 
 import { motion, useScroll } from "framer-motion";
 import { useRef } from "react";
-import { Search, Compass, Film, Share2, Rocket } from "lucide-react";
+import { Search, Compass, Film, Share2, TrendingUp } from "lucide-react";
 
 export default function Steps() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -45,23 +45,23 @@ export default function Steps() {
       title: "Grow",
       subtitle: "Measure & Scale",
       desc: "Continuous conversion tracking, data analysis, and iterative scaling to compound reach, brand loyalty, and revenue.",
-      icon: <Rocket className="w-5 h-5 text-brand-accent" />,
+      icon: <TrendingUp className="w-5 h-5 text-brand-accent" />,
     },
   ];
 
   return (
     <section
       ref={containerRef}
-      className="w-full py-28 md:py-40 bg-background-center/30 relative overflow-hidden border-t border-white/5"
+      className="w-full py-24 md:py-36 bg-[#0A0D0A] relative overflow-hidden border-t border-white/10"
       id="process"
     >
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Header */}
         <div className="text-center md:text-left mb-20 md:mb-28">
           <div className="flex items-center gap-3 mb-4 justify-center md:justify-start">
-            <span className="w-8 h-[1.5px] bg-brand-accent" />
-            <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-              // Execution Methodology
+            <span className="w-6 h-px bg-brand-accent" />
+            <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+              Execution Methodology
             </span>
           </div>
           <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight mb-4">
@@ -79,7 +79,7 @@ export default function Steps() {
 
           {/* Animated Brand Progress Track */}
           <motion.div
-            className="absolute top-[88px] left-8 right-8 h-[2px] bg-brand-accent origin-left shadow-[0_0_15px_rgba(196,232,109,0.7)]"
+            className="absolute top-[88px] left-8 right-8 h-[2px] bg-brand-accent origin-left"
             style={{ scaleX: scrollYProgress }}
           />
 
@@ -95,7 +95,7 @@ export default function Steps() {
                 className="flex flex-col items-center text-center px-2 group"
               >
                 {/* Node Icon Box */}
-                <div className="w-14 h-14 rounded-2xl bg-background-outer border-2 border-white/20 flex items-center justify-center mb-6 group-hover:border-brand-accent group-hover:shadow-[0_0_25px_rgba(196,232,109,0.5)] transition-all duration-400 bg-background-outer relative z-20">
+                <div className="w-12 h-12 rounded-full bg-[#0A0D0A] border border-white/20 flex items-center justify-center mb-6 group-hover:border-brand-accent transition-colors duration-300 relative z-20">
                   {step.icon}
                 </div>
 

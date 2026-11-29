@@ -37,17 +37,14 @@ export default function WhyBrandEx() {
   ];
 
   return (
-    <section className="w-full py-28 md:py-40 bg-background-outer relative overflow-hidden">
-      {/* Background Accent Gradients */}
-      <div className="absolute top-1/2 right-1/4 w-[600px] h-[600px] bg-brand-mid/10 blur-[160px] pointer-events-none rounded-full" />
-
+    <section className="w-full py-24 md:py-36 bg-[#070A07] relative border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 md:mb-24">
+        <div className="max-w-3xl mb-16 md:mb-20">
           <div className="flex items-center gap-3 mb-4">
-            <span className="w-8 h-[1.5px] bg-brand-accent" />
-            <span className="text-xs font-mono uppercase tracking-[0.25em] text-brand-accent font-semibold">
-              // The Competitive Edge
+            <span className="w-6 h-px bg-brand-accent" />
+            <span className="text-[11px] uppercase tracking-[0.22em] text-brand-accent font-semibold">
+              The Competitive Edge
             </span>
           </div>
           <h2 className="font-oswald text-5xl sm:text-7xl md:text-8xl font-bold text-white uppercase tracking-tight mb-6">
@@ -58,40 +55,34 @@ export default function WhyBrandEx() {
           </p>
         </div>
 
-        {/* 4 Major Selling Pillars Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+        {/* 4 Major Selling Pillars Architectural Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 border-t border-l border-white/10">
           {pillars.map((pillar, i) => (
             <motion.div
               key={pillar.num}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-50px" }}
-              transition={{ duration: 0.6, delay: i * 0.15 }}
-              className="glass-panel p-8 md:p-12 rounded-3xl border border-white/10 hover:border-brand-accent/40 transition-all duration-400 flex flex-col justify-between group relative overflow-hidden"
+              transition={{ duration: 0.5, delay: i * 0.1 }}
+              className="p-8 md:p-12 border-r border-b border-white/10 bg-[#0A0D0A] hover:bg-[#0E130E] transition-colors duration-300 flex flex-col justify-between group"
             >
-              {/* Ghost Numeral */}
-              <div className="absolute top-6 right-6 font-oswald text-7xl md:text-8xl font-bold text-white/[0.04] group-hover:text-brand-accent/[0.08] transition-colors pointer-events-none select-none">
-                {pillar.num}
-              </div>
-
               <div>
-                <div className="w-14 h-14 rounded-2xl bg-brand-accent/10 border border-brand-accent/20 flex items-center justify-center mb-8 group-hover:scale-110 group-hover:bg-brand-accent/20 transition-all duration-400">
-                  {pillar.icon}
-                </div>
-
-                <div className="flex items-center gap-3 mb-2">
-                  <span className="text-xs font-mono uppercase tracking-widest text-brand-accent font-bold">
-                    PILLAR {pillar.num}
+                <div className="flex items-center justify-between mb-8 pb-5 border-b border-white/10">
+                  <span className="text-xs font-mono uppercase tracking-[0.2em] text-white/45 font-semibold">
+                    {pillar.num}
                   </span>
+                  <div className="text-brand-accent">
+                    {pillar.icon}
+                  </div>
                 </div>
 
                 <h3 className="font-oswald text-3xl md:text-4xl font-bold uppercase text-white mb-2 group-hover:text-brand-accent transition-colors">
                   {pillar.title}
                 </h3>
-                <p className="font-oswald text-base text-brand-accent/90 uppercase tracking-wider font-semibold mb-4">
+                <p className="text-xs uppercase tracking-[0.16em] text-brand-accent/90 font-semibold mb-4">
                   {pillar.subtitle}
                 </p>
-                <p className="text-sm md:text-base text-foreground-muted font-light leading-relaxed">
+                <p className="text-sm md:text-base text-white/65 font-light leading-relaxed">
                   {pillar.desc}
                 </p>
               </div>
@@ -100,7 +91,7 @@ export default function WhyBrandEx() {
         </div>
 
         {/* Bottom Callout Banner */}
-        <div className="mt-16 p-6 sm:p-8 md:p-12 rounded-3xl bg-gradient-to-r from-background-center/50 to-background-outer border border-brand-accent/30 flex flex-col md:flex-row items-start md:items-center justify-between gap-8 shadow-2xl">
+        <div className="mt-12 p-6 sm:p-8 md:p-10 rounded-2xl bg-[#0C100C] border border-white/15 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
             <h4 className="font-oswald text-2xl md:text-3xl font-bold uppercase text-white mb-2">
               Ready to elevate your brand to the next level?

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useScroll, useTransform, Variants } from "framer-motion";
-import { ArrowRight, ChevronDown, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useRef } from "react";
 
@@ -83,10 +83,9 @@ export default function Hero() {
             }
           }}
         />
-        {/* Layered Vignettes and Brand Ambient Glow */}
-        <div className="absolute inset-0 bg-gradient-to-b from-background-outer/70 via-background-center/35 to-background-outer" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_0%,rgba(5,8,5,0.85)_100%)]" />
-        <div className="hero-grid absolute inset-0 opacity-40" />
+        {/* Cinema-grade dark scrims */}
+        <div className="absolute inset-0 bg-gradient-to-b from-[#070A07]/75 via-[#070A07]/35 to-[#070A07]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,transparent_25%,rgba(7,10,7,0.82)_100%)]" />
       </motion.div>
 
       {/* Main Hero Typography & Call to Actions */}
@@ -102,9 +101,9 @@ export default function Hero() {
             variants={itemVariants}
             className="eyebrow-chip mb-7"
           >
-            <span className="w-2 h-2 rounded-full bg-brand-accent animate-ping" />
-            <span className="text-[11px] md:text-xs font-mono uppercase tracking-[0.22em] text-white/90 font-medium">
-              BRANDEX MEDIA // CREATIVE STUDIO & DIGITAL GROWTH
+            <span className="status-dot" />
+            <span className="text-[11px] uppercase tracking-[0.2em] text-white/90 font-medium">
+              Digital Marketing · Event Management · Production Studio
             </span>
           </motion.div>
 
@@ -150,10 +149,10 @@ export default function Hero() {
 
             <Link
               href="/contact"
-              className="button-secondary"
+              className="button-secondary group"
             >
               <span>Start a Project</span>
-              <Sparkles className="w-4 h-4 text-brand-accent" />
+              <ArrowUpRight className="w-4 h-4 text-brand-accent transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </motion.div>
         </motion.div>

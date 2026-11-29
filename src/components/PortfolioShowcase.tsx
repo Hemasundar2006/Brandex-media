@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -13,7 +13,6 @@ import {
   Mail,
   MapPin,
   MessageSquare,
-  Play,
   Send,
 } from "lucide-react";
 
@@ -164,43 +163,6 @@ const timeSlots = [
   "07:30 PM",
 ];
 
-function AnimatedCounter({
-  target,
-  suffix,
-  decimals = 0,
-}: {
-  target: number;
-  suffix: string;
-  decimals?: number;
-}) {
-  const [val, setVal] = useState(0);
-
-  useEffect(() => {
-    const duration = 1100;
-    const start = performance.now();
-    let frameId: number;
-
-    const tick = (now: number) => {
-      const progress = Math.min((now - start) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-      setVal(target * eased);
-      if (progress < 1) {
-        frameId = requestAnimationFrame(tick);
-      }
-    };
-
-    frameId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frameId);
-  }, [target]);
-
-  return (
-    <span>
-      {decimals > 0 ? val.toFixed(decimals) : Math.round(val)}
-      {suffix}
-    </span>
-  );
-}
-
 export default function PortfolioShowcase() {
   const [workFilter, setWorkFilter] = useState<WorkFilter>("ALL");
   const [selectedServices, setSelectedServices] = useState<string[]>([
@@ -261,20 +223,8 @@ export default function PortfolioShowcase() {
               "radial-gradient(ellipse 80% 60% at 50% 32%, rgba(27, 122, 77, 0.42) 0%, rgba(15, 81, 50, 0.28) 42%, rgba(5, 7, 5, 0.98) 85%), linear-gradient(180deg, #040605 0%, #07190F 50%, #050705 100%)",
           }}
         >
-          <motion.div
-            aria-hidden="true"
-            animate={{ opacity: [0.25, 0.45, 0.25], scale: [1, 1.06, 1] }}
-            transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-            className="pointer-events-none absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(85vw,780px)] h-[280px] sm:h-[360px] rounded-full bg-[#1B7A4D]/25 blur-[120px]"
-          />
-
           <div className="w-full max-w-5xl mx-auto my-auto text-center flex flex-col items-center relative z-10">
-            <motion.div
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-              className="inline-flex flex-wrap items-center justify-center gap-x-2.5 sm:gap-x-4 gap-y-1.5 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-2xl sm:rounded-full bg-black/50 border border-white/15 backdrop-blur-md mb-6 sm:mb-8 max-w-full"
-            >
+            <div className="inline-flex flex-wrap items-center justify-center gap-x-2.5 sm:gap-x-4 gap-y-1.5 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-2xl sm:rounded-full bg-black/50 border border-white/15 backdrop-blur-md mb-6 sm:mb-8 max-w-full">
               {mainPillars.map((item, idx) => (
                 <span key={item.title} className="inline-flex items-center gap-2.5 sm:gap-4">
                   <a
@@ -288,43 +238,23 @@ export default function PortfolioShowcase() {
                   )}
                 </span>
               ))}
-            </motion.div>
-
-            <div className="overflow-hidden mb-4 sm:mb-5">
-              <motion.h1
-                initial={{ y: "100%", opacity: 0 }}
-                animate={{ y: "0%", opacity: 1 }}
-                transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
-                className="font-oswald text-[2.85rem] sm:text-7xl md:text-8xl lg:text-[124px] font-bold uppercase leading-[0.88] tracking-tight text-white"
-              >
-                BRANDEX <span className="text-brand-accent">MEDIA</span>
-              </motion.h1>
             </div>
 
-            <motion.p
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.25, ease: [0.16, 1, 0.3, 1] }}
-              className="font-oswald text-lg sm:text-3xl uppercase tracking-[0.06em] sm:tracking-[0.08em] text-white/95 mb-2.5 sm:mb-3"
-            >
+            <div className="overflow-hidden mb-4 sm:mb-5">
+              <h1 className="font-oswald text-[2.85rem] sm:text-7xl md:text-8xl lg:text-[124px] font-bold uppercase leading-[0.88] tracking-tight text-white">
+                BRANDEX <span className="text-brand-accent">MEDIA</span>
+              </h1>
+            </div>
+
+            <p className="font-oswald text-lg sm:text-3xl uppercase tracking-[0.06em] sm:tracking-[0.08em] text-white/95 mb-2.5 sm:mb-3">
               Building brands. Creating stories.
-            </motion.p>
+            </p>
 
-            <motion.p
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.35, ease: [0.16, 1, 0.3, 1] }}
-              className="text-xs sm:text-sm text-white/70 leading-relaxed max-w-xl mb-7 sm:mb-10 px-2"
-            >
+            <p className="text-xs sm:text-sm text-white/70 leading-relaxed max-w-xl mb-7 sm:mb-10 px-2">
               Creative Agency, Event Management &amp; Production Studio based in Visakhapatnam &amp; serving IND &amp; USA.
-            </motion.p>
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, delay: 0.45, ease: [0.16, 1, 0.3, 1] }}
-              className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto max-w-xs sm:max-w-none"
-            >
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 sm:gap-4 w-full sm:w-auto max-w-xs sm:max-w-none">
               <a
                 href="#book-demo"
                 className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-brand-accent text-[#050705] text-xs font-bold uppercase tracking-[0.16em] hover:bg-white transition-colors"
@@ -340,7 +270,7 @@ export default function PortfolioShowcase() {
               >
                 <span>Let&apos;s connect</span>
               </a>
-            </motion.div>
+            </div>
           </div>
         </div>
 
@@ -353,11 +283,7 @@ export default function PortfolioShowcase() {
                 className="py-3 px-3 sm:py-0 sm:px-4 text-center rounded-xl md:rounded-none bg-[#0C110D] md:bg-transparent border md:border-0 border-white/10"
               >
                 <p className="font-oswald text-2xl sm:text-4xl font-bold text-white">
-                  <AnimatedCounter
-                    target={m.target}
-                    suffix={m.suffix}
-                    decimals={m.decimals}
-                  />
+                  {m.decimals ? m.target.toFixed(m.decimals) : m.target}{m.suffix}
                 </p>
                 <p className="text-[10px] sm:text-[11px] uppercase tracking-[0.12em] sm:tracking-[0.16em] text-white/55 mt-1">
                   {m.label}
@@ -406,8 +332,9 @@ export default function PortfolioShowcase() {
                     src={pillar.image}
                     alt={pillar.title}
                     fill
+                    quality={65}
                     className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out opacity-75 group-hover:opacity-90"
-                    sizes="(max-width: 1024px) 100vw, 33vw"
+                    sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#050705] via-[#050705]/70 to-transparent" />
 
@@ -763,6 +690,7 @@ export default function PortfolioShowcase() {
                     src={brand.src}
                     alt={brand.name}
                     fill
+                    quality={65}
                     className="object-contain"
                     sizes="180px"
                   />
@@ -824,26 +752,25 @@ export default function PortfolioShowcase() {
                       <>
                         <video
                           src={item.video}
-                          autoPlay
-                          muted
-                          loop
+                          poster="/Screenshot 2026-07-15 223705.png"
+                          preload="none"
+                          controls
                           playsInline
-                          className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                          aria-label={`${item.title} video`}
+                          className="w-full h-full object-cover"
                         />
-                        <span className="absolute top-3.5 left-3.5 p-2 rounded-full bg-black/75 border border-white/15 text-brand-accent">
-                          <Play className="w-3.5 h-3.5 fill-current" />
-                        </span>
                       </>
                     ) : (
                       <Image
                         src={item.image || "/IMG_2201.JPG.jpeg"}
                         alt={item.title}
                         fill
+                        quality={65}
                         className={`object-cover ${item.imageClass || "object-center"} group-hover:scale-105 transition-transform duration-700 ease-out`}
-                        sizes="(max-width: 768px) 100vw, 33vw"
+                        sizes="(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 33vw"
                       />
                     )}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0D120E] via-transparent to-transparent opacity-65" />
+                    {!item.video && <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0D120E] via-transparent to-transparent opacity-65" />}
                     <span className="absolute top-3.5 right-3.5 px-3 py-1 rounded-full bg-black/80 border border-brand-accent/40 text-[10px] font-mono text-brand-accent font-bold">
                       {item.metric}
                     </span>

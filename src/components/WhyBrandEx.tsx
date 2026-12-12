@@ -103,12 +103,14 @@ export default function WhyBrandEx() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto flex-shrink-0">
             <Link
               href="/pricing"
+              title="View BrandEx Media growth packages"
               className="px-6 py-3.5 rounded-full bg-white/10 hover:bg-white/15 border border-white/20 text-white font-oswald text-xs uppercase tracking-widest font-bold transition-all text-center"
             >
               View Packages
             </Link>
             <Link
               href="/contact"
+              title="Start a conversation with BrandEx Media"
               className="px-6 py-3.5 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-all shadow-[0_0_20px_rgba(196,232,109,0.3)] text-center"
             >
               Start Conversation →

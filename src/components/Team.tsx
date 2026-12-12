@@ -64,7 +64,8 @@ export default function Team() {
               <div className="relative w-56 h-64 sm:w-52 sm:h-72 lg:w-60 lg:h-80 rounded-3xl overflow-hidden flex-shrink-0 shadow-2xl bg-white/5 border border-white/10">
                 <Image
                   src={founder.image}
-                  alt={founder.name}
+                  alt={`${founder.name}, ${founder.role} at BrandEx Media`}
+                  title={`${founder.name} — ${founder.role}`}
                   fill
                   className="object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                   sizes="300px"
@@ -94,6 +95,7 @@ export default function Team() {
                 <div className="flex items-center justify-center sm:justify-start gap-3 pt-4 border-t border-white/10">
                   <a
                     href={founder.linkedin}
+                    title={`View ${founder.name} on LinkedIn`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-2.5 rounded-full bg-white/5 hover:bg-brand-accent hover:text-background-outer text-white/70 border border-white/10 transition-colors"
@@ -103,6 +105,7 @@ export default function Team() {
                   </a>
                   <a
                     href={founder.instagram}
+                    title={`View ${founder.name} on Instagram`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-2.5 rounded-full bg-white/5 hover:bg-brand-accent hover:text-background-outer text-white/70 border border-white/10 transition-colors"
@@ -112,6 +115,7 @@ export default function Team() {
                   </a>
                   <a
                     href="https://wa.me/919010205771"
+                  title={`Connect with ${founder.name} through BrandEx Media`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="ml-auto inline-flex items-center gap-1 text-xs font-oswald uppercase tracking-widest text-brand-accent font-bold hover:text-white transition-colors"

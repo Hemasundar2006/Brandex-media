@@ -33,6 +33,7 @@ export default function Preloader() {
         <img 
           src="/IMG_6459.PNG" 
           alt="BrandEx Media" 
+          title="BrandEx Media creative and digital marketing agency"
           className="absolute inset-0 w-full h-full object-contain opacity-100 z-10" 
         />
       </motion.div>

@@ -141,6 +141,7 @@ export default function Hero() {
           >
             <Link
               href="#selected-work"
+              title="Explore BrandEx Media selected work"
               className="button-primary group"
             >
               <span>Explore Our Work</span>
@@ -149,6 +150,7 @@ export default function Hero() {
 
             <Link
               href="/contact"
+              title="Start a digital marketing project with BrandEx Media"
               className="button-secondary group"
             >
               <span>Start a Project</span>

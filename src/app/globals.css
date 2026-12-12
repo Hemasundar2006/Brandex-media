@@ -169,6 +169,71 @@ a, button {
 .button-secondary { border: 1px solid rgba(255,255,255,.18); background: transparent; color: #F5F5F0; }
 .button-secondary:hover { transform: translateY(-1px); border-color: var(--color-brand-accent); color: var(--color-brand-accent); }
 
+.seo-service-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 7vw, 7rem);
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: clamp(5rem, 9vw, 9rem) clamp(1.5rem, 5vw, 4rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.seo-service-intro__heading h2 {
+  max-width: 48rem;
+  margin-top: 1.25rem;
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2.25rem, 4.5vw, 4.75rem);
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.seo-service-intro__copy { align-self: end; }
+
+.seo-service-intro__copy p {
+  color: rgba(255, 255, 255, 0.62);
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  line-height: 1.8;
+}
+
+.seo-service-intro__copy p + p { margin-top: 1.25rem; }
+
+.seo-service-intro__copy strong {
+  color: rgba(255, 255, 255, 0.94);
+  font-weight: 600;
+}
+
+.seo-service-intro__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.seo-service-intro__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid rgba(196, 232, 109, 0.25);
+  border-radius: 9999px;
+  color: var(--color-brand-accent);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.seo-service-intro__links a:hover {
+  border-color: var(--color-brand-accent);
+  background: rgba(196, 232, 109, 0.08);
+}
+
 /* Ensure images / videos never overflow their container */
 img,
 video {
@@ -249,4 +314,11 @@ body.menu-open {
 @media (max-width: 640px) {
   .hero-title { font-size: clamp(3.25rem, 18vw, 5rem); line-height: .88; }
   .button-primary, .button-secondary { width: 100%; }
+}
+
+@media (max-width: 900px) {
+  .seo-service-intro {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
 }

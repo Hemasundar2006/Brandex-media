@@ -17,14 +17,25 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.brandexmarketing.in"),
   title: {
-    default: "BrandEx Media | Creative Agency, Content Production & Digital Growth",
+    default: "Digital Marketing Agency in Andhra Pradesh | BrandEx Media",
     template: "%s | BrandEx Media",
   },
   description:
-    "BrandEx Media is a premier creative media, visual production, and digital marketing agency based in IND and USA. We build cinematic content, brand strategies, and high-converting marketing campaigns that demand attention.",
+    "BrandEx Media is a digital marketing agency in Andhra Pradesh, India, specialising in content creation, short reels, social media marketing and performance-led digital campaigns.",
   keywords: [
     "BrandEx Media",
+    "content creation",
+    "short reels",
+    "reel marketing",
+    "marketing agency",
+    "digital marketing",
     "digital marketing agency",
+    "digital marketing in Andhra Pradesh",
+    "digital marketing agency in Andhra Pradesh",
+    "best digital marketing agency in India",
+    "popular marketing agency",
+    "top 5 digital marketing agency",
+    "digital marketing agency in Visakhapatnam",
     "content creation agency",
     "branding agency",
     "video production studio",
@@ -41,9 +52,9 @@ export const metadata: Metadata = {
     canonical: "https://www.brandexmarketing.in",
   },
   openGraph: {
-    title: "BrandEx Media | Creative Agency & Production Studio",
+    title: "Digital Marketing Agency in Andhra Pradesh | BrandEx Media",
     description:
-      "We make brands impossible to ignore. Strategy, high-end visual production, and measurable digital growth.",
+      "Content creation, short reels, social media and performance marketing from BrandEx Media in Visakhapatnam, Andhra Pradesh.",
     url: "https://www.brandexmarketing.in",
     siteName: "BrandEx Media",
     images: [
@@ -59,8 +70,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "BrandEx Media | Creative Agency & Production Studio",
-    description: "We make brands impossible to ignore. Creative strategy, visual production, and digital growth.",
+    title: "Digital Marketing Agency in Andhra Pradesh | BrandEx Media",
+    description: "Content creation, short reels and measurable digital marketing for ambitious brands across India.",
     images: ["/IMG_6459.PNG"],
   },
   robots: {
@@ -86,7 +97,21 @@ const jsonLd = {
       url: "https://www.brandexmarketing.in",
       logo: "https://www.brandexmarketing.in/IMG_6459.PNG",
       description:
-        "BrandEx Media is a modern creative media and digital marketing agency specializing in digital growth, branding, commercial video production, and content creation.",
+        "BrandEx Media is a digital marketing and content creation agency in Visakhapatnam, Andhra Pradesh, specialising in short reels, social media marketing, performance campaigns, branding and commercial video production.",
+      slogan: "We make brands impossible to ignore.",
+      knowsAbout: [
+        "Digital Marketing",
+        "Content Creation",
+        "Short Reels",
+        "Social Media Marketing",
+        "Performance Marketing",
+        "Brand Strategy",
+        "Video Production",
+      ],
+      areaServed: [
+        { "@type": "State", name: "Andhra Pradesh" },
+        { "@type": "Country", name: "India" },
+      ],
       founders: [
         {
           "@type": "Person",
@@ -114,6 +139,22 @@ const jsonLd = {
         "https://www.instagram.com/brand_exmedia/",
         "https://www.linkedin.com/company/brandex-media",
       ],
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Digital Marketing and Creative Services",
+        itemListElement: [
+          "Digital Marketing",
+          "Content Creation",
+          "Short Reels and Video Production",
+          "Social Media Marketing",
+          "Branding and Identity",
+          "Influencer Marketing",
+          "Web Development",
+        ].map((name) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name },
+        })),
+      },
     },
     {
       "@type": "WebSite",

@@ -5,16 +5,16 @@ import Image from "next/image";
 
 export default function TrustedBy() {
   const brandLogos = [
-    { src: "/Screenshot 2026-07-09 010405.png", name: "Client Partner 1" },
-    { src: "/Screenshot 2026-07-09 010419.png", name: "Client Partner 2" },
-    { src: "/Screenshot 2026-07-09 010425.png", name: "Client Partner 3" },
-    { src: "/Screenshot 2026-07-09 010441.png", name: "Client Partner 4" },
-    { src: "/Screenshot 2026-07-09 010448.png", name: "Client Partner 5" },
-    { src: "/Screenshot 2026-07-09 010528.png", name: "Client Partner 6" },
-    { src: "/Screenshot 2026-07-09 010539.png", name: "Client Partner 7" },
-    { src: "/Screenshot 2026-07-09 010556.png", name: "Client Partner 8" },
-    { src: "/Screenshot 2026-07-09 010711.png", name: "Client Partner 9" },
-    { src: "/Screenshot 2026-07-09 010722.png", name: "Client Partner 10" },
+    { src: "/Screenshot 2026-07-09 010405.png", name: "BrandEx Media client brand logo 1" },
+    { src: "/Screenshot 2026-07-09 010419.png", name: "BrandEx Media client brand logo 2" },
+    { src: "/Screenshot 2026-07-09 010425.png", name: "BrandEx Media client brand logo 3" },
+    { src: "/Screenshot 2026-07-09 010441.png", name: "BrandEx Media client brand logo 4" },
+    { src: "/Screenshot 2026-07-09 010448.png", name: "BrandEx Media client brand logo 5" },
+    { src: "/Screenshot 2026-07-09 010528.png", name: "BrandEx Media client brand logo 6" },
+    { src: "/Screenshot 2026-07-09 010539.png", name: "BrandEx Media client brand logo 7" },
+    { src: "/Screenshot 2026-07-09 010556.png", name: "BrandEx Media client brand logo 8" },
+    { src: "/Screenshot 2026-07-09 010711.png", name: "BrandEx Media client brand logo 9" },
+    { src: "/Screenshot 2026-07-09 010722.png", name: "BrandEx Media client brand logo 10" },
   ];
 
   return (
@@ -47,6 +47,7 @@ export default function TrustedBy() {
               <Image
                 src={logo.src}
                 alt={logo.name}
+                title={logo.name}
                 fill
                 className="object-contain"
                 sizes="150px"

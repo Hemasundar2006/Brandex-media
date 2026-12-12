@@ -57,6 +57,7 @@ export default function InsightsPreview() {
           </div>
           <Link
             href="/insights"
+            title="Browse all BrandEx Media insights"
             className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-oswald text-xs uppercase tracking-widest font-bold transition-all group"
           >
             <span>Browse All Insights</span>
@@ -75,12 +76,13 @@ export default function InsightsPreview() {
               transition={{ duration: 0.6, delay: i * 0.15 }}
               className="glass-panel rounded-3xl overflow-hidden border border-white/10 hover:border-brand-accent/50 transition-all duration-400 group flex flex-col justify-between"
             >
-              <Link href={`/insights/${art.slug}`} className="block">
+              <Link href={`/insights/${art.slug}`} title={`Read ${art.title}`} className="block">
                 {/* Image Container */}
                 <div className="relative aspect-[16/10] w-full overflow-hidden bg-background-center/30">
                   <Image
                     src={art.image}
-                    alt={art.title}
+                    alt={`${art.title} — BrandEx Media insight`}
+                    title={art.title}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     sizes="(max-width: 768px) 100vw, 33vw"

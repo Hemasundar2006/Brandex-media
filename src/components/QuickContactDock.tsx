@@ -95,6 +95,7 @@ export default function QuickContactDock() {
                   <a
                     key={i}
                     href={opt.href}
+                    title={opt.title}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsOpen(false)}
@@ -115,6 +116,7 @@ export default function QuickContactDock() {
                   <Link
                     key={i}
                     href={opt.href}
+                    title={opt.title}
                     onClick={() => setIsOpen(false)}
                     className="flex items-center gap-3.5 p-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-transparent hover:border-brand-accent/30 transition-all group"
                   >

@@ -283,6 +283,7 @@ export default function Work() {
           >
             <Link 
               href={flagshipProject.externalLink || `/portfolio/${flagshipProject.slug}`} 
+            title={`View ${flagshipProject.title} case study`}
               className="block w-full"
               {...(flagshipProject.externalLink ? { target: "_blank", rel: "noopener noreferrer" } : {})}
             >
@@ -311,7 +312,8 @@ export default function Work() {
                   ) : (
                     <Image
                       src={flagshipProject.image || "/Screenshot 2026-07-15 223705.png"}
-                      alt={flagshipProject.title}
+                      alt={`${flagshipProject.title} campaign by BrandEx Media`}
+                      title={`${flagshipProject.title} case study`}
                       fill
                       priority
                       className={`object-cover ${flagshipProject.imagePosition || "object-top"} group-hover:scale-105 transition-transform duration-700 ease-out`}
@@ -384,6 +386,7 @@ export default function Work() {
                 >
                   <Link 
                     href={project.externalLink || `/portfolio/${project.slug}`} 
+                    title={`View ${project.title} case study`}
                     className="block w-full"
                     {...(project.externalLink ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   >
@@ -415,7 +418,8 @@ export default function Work() {
                         <div className="relative w-full h-full">
                           <Image
                             src={project.image || "/Screenshot 2026-07-15 223705.png"}
-                            alt={project.title}
+                            alt={`${project.title} campaign by BrandEx Media`}
+                            title={`${project.title} case study`}
                             fill
                             className={`object-cover ${project.imagePosition || "object-top"} group-hover:scale-105 transition-transform duration-700 ease-out`}
                             sizes="(max-width: 768px) 100vw, 50vw"
@@ -467,6 +471,7 @@ export default function Work() {
         <div className="mt-20 text-center">
           <Link
             href="/portfolio"
+            title="Explore all BrandEx Media case studies"
             className="inline-flex items-center gap-3 px-9 py-4 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-oswald text-sm uppercase tracking-widest font-bold transition-all duration-300 hover:border-brand-accent/50 hover:shadow-[0_0_25px_rgba(196,232,109,0.2)] group"
           >
             <span>Explore Complete Archive & All Case Studies</span>

@@ -81,6 +81,7 @@ export default function Header() {
               <Image
                 src="/IMG_6459.PNG"
                 alt="BrandEx Media"
+                title="BrandEx Media digital marketing agency"
                 fill
                 priority
                 className="object-contain object-left transition-transform duration-300 group-hover:scale-105"
@@ -103,6 +104,7 @@ export default function Header() {
                 <Link
                   key={item.name}
                   href={item.path}
+                title={`Visit ${item.name} page`}
                   className={`relative text-[11px] uppercase tracking-[.18em] font-semibold transition-colors py-1 ${
                     isActive ? "text-brand-accent" : "text-white/85 hover:text-brand-accent"
                   }`}
@@ -171,6 +173,7 @@ export default function Header() {
                     >
                       <Link
                         href={item.path}
+                        title={`Visit ${item.name} page`}
                         className={`flex items-center justify-between text-3xl sm:text-4xl font-oswald uppercase tracking-tight transition-colors px-4 py-5 rounded-2xl border-b border-white/10 min-h-[72px] ${isActive ? "text-brand-accent font-bold bg-white/[0.04]" : "text-white/80 hover:text-white hover:bg-white/[0.03]"
                           }`}
                         onClick={() => setMenuOpen(false)}
@@ -188,6 +191,7 @@ export default function Header() {
             <div className="mt-8 pt-7 border-t border-white/10 flex flex-col gap-5">
               <Link
                 href="/contact"
+                title="Start a project with BrandEx Media"
                 onClick={() => setMenuOpen(false)}
                 className="w-full px-6 py-5 rounded-2xl bg-brand-accent text-background-outer font-oswald text-base uppercase tracking-widest font-bold flex items-center justify-center gap-3 shadow-[0_10px_30px_rgba(196,232,109,0.3)] min-h-[64px]"
               >

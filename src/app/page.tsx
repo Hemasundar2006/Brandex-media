@@ -12,6 +12,30 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import InsightsPreview from "@/components/InsightsPreview";
 import ContactForm from "@/components/ContactForm";
 import { MapPin, Mail, Phone } from "lucide-react";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Digital Marketing Agency in Andhra Pradesh, India",
+  description:
+    "Grow with BrandEx Media, a digital marketing agency in Andhra Pradesh offering content creation, short reels, social media marketing, paid campaigns and brand strategy across India.",
+  keywords: [
+    "content creation",
+    "short reels",
+    "marketing",
+    "digital marketing",
+    "digital marketing in Andhra Pradesh",
+    "best digital marketing agency in India",
+    "popular marketing agency",
+    "top 5 digital marketing agency",
+  ],
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Digital Marketing Agency in Andhra Pradesh | BrandEx Media",
+    description:
+      "Content creation, short reels and performance-led digital marketing for brands in Andhra Pradesh and across India.",
+    url: "/",
+  },
+};
 
 export default function Home() {
   return (
@@ -30,9 +54,9 @@ export default function Home() {
           <span className="section-kicker">From the studio</span>
           <p>Ideas made visible.<br /><em>Brands made memorable.</em></p>
         </div>
-        <div className="editorial-image-band__image editorial-image-band__image--one"><img src="/IMG_2201.JPG.jpeg" alt="Styled beverage product photography from a BrandEx studio shoot" /></div>
-        <div className="editorial-image-band__image editorial-image-band__image--two"><img src="/Screenshot 2026-07-15 223727.png" alt="Lifestyle campaign visual produced by BrandEx Media" /></div>
-        <div className="editorial-image-band__image editorial-image-band__image--three"><img src="/IMG_1895.JPG.jpeg" alt="Behind the scenes of a cinematic studio lighting setup" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--one"><img src="/IMG_2201.JPG.jpeg" alt="Styled beverage product photography from a BrandEx studio shoot" title="BrandEx Media product content creation shoot" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--two"><img src="/Screenshot 2026-07-15 223727.png" alt="Lifestyle campaign visual produced by BrandEx Media" title="BrandEx Media lifestyle marketing campaign" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--three"><img src="/IMG_1895.JPG.jpeg" alt="Behind the scenes of a cinematic studio lighting setup" title="Behind the scenes at BrandEx Media production studio" /></div>
         <span className="editorial-image-band__index">01 — 03 &nbsp; Selected frames</span>
       </section>
 
@@ -42,7 +66,29 @@ export default function Home() {
       <section className="creative-manifesto">
         <div><span className="section-kicker">One team, full picture</span><h2>Make the story.<br /><em>Make it travel.</em></h2></div>
         <p>We bring your brand from the first clear idea to the final campaign—strategy, identity, production, creators and digital growth working together.</p>
-        <a href="/services" className="manifesto-link">Explore our capabilities <span aria-hidden="true">↗</span></a>
+        <a href="/services" title="Explore BrandEx Media services" className="manifesto-link">Explore our capabilities <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section className="seo-service-intro" aria-labelledby="seo-service-title">
+        <div className="seo-service-intro__heading">
+          <span className="section-kicker">Digital growth from Andhra Pradesh</span>
+          <h2 id="seo-service-title">
+            Content creation, short reels &amp; digital marketing that move brands forward.
+          </h2>
+        </div>
+        <div className="seo-service-intro__copy">
+          <p>
+            BrandEx Media is a full-service <strong>digital marketing agency in Andhra Pradesh</strong>, helping businesses in Visakhapatnam and across India turn attention into measurable growth. Our team combines brand strategy, social media marketing, paid advertising and campaign optimisation in one connected system.
+          </p>
+          <p>
+            From high-impact <strong>content creation</strong> and scroll-stopping <strong>short reels</strong> to performance-led digital marketing, every campaign is designed around your audience and commercial goals. If you are comparing the best digital marketing agencies in India, explore our work, process and transparent results before choosing your growth partner.
+          </p>
+          <div className="seo-service-intro__links">
+            <a href="/services/digital-marketing" title="Digital marketing services in Andhra Pradesh">Explore digital marketing <span aria-hidden="true">↗</span></a>
+            <a href="/services/content-creation" title="Content creation services by BrandEx Media">Explore content creation <span aria-hidden="true">↗</span></a>
+            <a href="/services/reels-and-short-form-video" title="Short reels and short-form video services">Explore short reels <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </section>
 
       {/* 4. Selected Work & Asymmetric Case Studies */}

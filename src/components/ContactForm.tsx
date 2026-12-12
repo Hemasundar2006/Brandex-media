@@ -129,6 +129,7 @@ export default function ContactForm() {
               </button>
               <a
                 href="tel:+919494835771"
+            title="Call BrandEx Media"
                 className="px-6 py-3 rounded-full bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold transition-all hover:bg-white"
               >
                 Call Office Directly
@@ -360,6 +361,7 @@ export default function ContactForm() {
 
               <a
                 href={buildWhatsAppUrl()}
+            title="Send this project enquiry to BrandEx Media on WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex-1 py-4 sm:py-5 rounded-2xl border border-brand-accent/50 text-brand-accent font-oswald text-base sm:text-lg uppercase tracking-widest font-bold flex items-center justify-center gap-2.5 transition-all duration-300 hover:bg-brand-accent hover:text-background-outer"

@@ -77,6 +77,7 @@ export default function SocialFeed() {
           </div>
           <a
             href="https://www.instagram.com/brand_exmedia/"
+            title="Follow BrandEx Media on Instagram"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2.5 px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-white font-oswald text-xs uppercase tracking-widest font-bold transition-all group"
@@ -102,7 +103,8 @@ export default function SocialFeed() {
               <div className="relative aspect-[9/14] w-full overflow-hidden bg-background-center/30">
                 <Image
                   src={post.image}
-                  alt={post.title}
+                  alt={`${post.title} by BrandEx Media`}
+                  title={`${post.title} content creation showcase`}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                   sizes="(max-width: 768px) 100vw, 25vw"
@@ -134,6 +136,7 @@ export default function SocialFeed() {
                   ) : (
                     <a
                       href={post.reelUrl}
+                      title={`Watch ${post.title} on Instagram`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="w-14 h-14 rounded-full bg-brand-accent text-background-outer flex items-center justify-center shadow-[0_0_30px_rgba(196,232,109,0.5)] transform scale-90 group-hover:scale-100 transition-transform"

@@ -82,6 +82,7 @@ export default function IntroStatement() {
             </div>
             <Link
               href="/about"
+              title="Read the BrandEx Media agency story"
               className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.18em] text-brand-accent font-bold hover:text-white transition-colors group"
             >
               <span>Read Agency Story</span>

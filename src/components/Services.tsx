@@ -125,6 +125,7 @@ export default function Services() {
                     <div className="flex items-center gap-3">
                       <Link
                         href={`/services/${svc.slug}`}
+                        title={`Explore ${svc.title} services`}
                         className={`w-11 h-11 rounded-full flex items-center justify-center border transition-all duration-300 ${
                           isHovered
                             ? "bg-brand-accent text-background-outer border-brand-accent shadow-[0_0_20px_rgba(196,232,109,0.4)]"
@@ -178,7 +179,8 @@ export default function Services() {
                   >
                     <Image
                       src={services[activeHoverIndex].previewImage}
-                      alt={services[activeHoverIndex].title}
+                      alt={`${services[activeHoverIndex].title} service by BrandEx Media`}
+                      title={`${services[activeHoverIndex].title} service in Andhra Pradesh`}
                       fill
                       className="object-cover"
                       sizes="(max-width: 1200px) 50vw, 40vw"
@@ -195,6 +197,7 @@ export default function Services() {
                     </span>
                     <Link
                       href={`/services/${services[activeHoverIndex].slug}`}
+                      title={`Explore ${services[activeHoverIndex].title} services`}
                       className="text-xs font-oswald uppercase tracking-wider text-white hover:text-brand-accent flex items-center gap-1 font-bold"
                     >
                       <span>Explore</span>
@@ -248,7 +251,8 @@ export default function Services() {
                     <div className="relative aspect-video rounded-xl overflow-hidden mb-4 shadow-lg">
                       <Image
                         src={svc.previewImage}
-                        alt={svc.title}
+                        alt={`${svc.title} service by BrandEx Media`}
+                        title={`${svc.title} service in Andhra Pradesh`}
                         fill
                         className="object-cover"
                       />
@@ -267,6 +271,7 @@ export default function Services() {
                     </ul>
                     <Link
                       href={`/services/${svc.slug}`}
+                      title={`View ${svc.title} service details`}
                       className="inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold"
                     >
                       <span>View Service Details</span>

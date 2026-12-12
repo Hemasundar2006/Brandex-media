@@ -55,11 +55,12 @@ export default function Footer() {
           {/* Brand Column (5 cols) */}
           <div className="lg:col-span-5 flex flex-col justify-between">
             <div>
-              <Link href="/" className="inline-block mb-6">
+              <Link href="/" title="BrandEx Media home" className="inline-block mb-6">
                 <div className="relative w-40 h-11">
                   <Image
                     src="/IMG_6459.PNG"
                     alt="BrandEx Media"
+                    title="BrandEx Media digital marketing agency in Andhra Pradesh"
                     fill
                     className="object-contain"
                   />
@@ -100,6 +101,7 @@ export default function Footer() {
                 <li key={item.name}>
                   <Link
                     href={item.href}
+                    title={`Visit ${item.name}`}
                     className="text-sm text-white/70 hover:text-white transition-colors flex items-center gap-1 group"
                   >
                     <span>{item.name}</span>
@@ -120,6 +122,7 @@ export default function Footer() {
                 <li key={item.name}>
                   <Link
                     href={item.href}
+                    title={`Learn about ${item.name}`}
                     className="text-sm text-white/70 hover:text-white transition-colors flex items-center gap-1 group"
                   >
                     <span>{item.name}</span>
@@ -138,6 +141,7 @@ export default function Footer() {
             <div className="flex flex-col gap-3">
               <a
                 href="https://www.instagram.com/brand_exmedia/"
+                title="Follow BrandEx Media on Instagram"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 text-sm text-white/70 hover:text-brand-accent transition-colors"
@@ -147,6 +151,7 @@ export default function Footer() {
               </a>
               <a
                 href="https://www.linkedin.com/company/brandex-media"
+                title="Follow BrandEx Media on LinkedIn"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 text-sm text-white/70 hover:text-brand-accent transition-colors"
@@ -156,6 +161,7 @@ export default function Footer() {
               </a>
               <a
                 href="https://wa.me/919010205771"
+                title="Chat with BrandEx Media on WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2.5 text-sm text-white/70 hover:text-brand-accent transition-colors"
@@ -165,6 +171,7 @@ export default function Footer() {
               </a>
               <a
                 href="mailto:teambrandexmedia@gmail.com"
+                title="Email BrandEx Media"
                 className="flex items-center gap-2.5 text-sm text-white/70 hover:text-brand-accent transition-colors"
               >
                 <Mail className="w-4 h-4" />
@@ -177,6 +184,7 @@ export default function Footer() {
               <p className="text-xs text-white/70 mb-3 font-light">Have an urgent campaign brief?</p>
               <Link
                 href="/contact"
+                title="Start a project with BrandEx Media"
                 className="inline-flex items-center justify-center w-full py-2.5 rounded-xl bg-brand-accent text-background-outer font-oswald text-xs uppercase tracking-widest font-bold hover:bg-white transition-colors"
               >
                 Start a Project →
@@ -189,16 +197,16 @@ export default function Footer() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50 font-mono">
           <p className="text-center sm:text-left">© 2026 BrandEx Media. All rights reserved. Registered Creative Agency.</p>
           <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
-            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+            <Link href="/privacy-policy" title="Read the BrandEx Media privacy policy" className="hover:text-white transition-colors">
               Privacy Policy
             </Link>
-            <Link href="/terms" className="hover:text-white transition-colors">
+            <Link href="/terms" title="Read the BrandEx Media terms and conditions" className="hover:text-white transition-colors">
               Terms &amp; Conditions
             </Link>
-            <Link href="/faq" className="hover:text-white transition-colors">
+            <Link href="/faq" title="BrandEx Media frequently asked questions" className="hover:text-white transition-colors">
               FAQ
             </Link>
-            <a href="/sitemap.xml" className="hover:text-white transition-colors">
+            <a href="/sitemap.xml" title="View the BrandEx Media XML sitemap" className="hover:text-white transition-colors">
               Sitemap
             </a>
           </div>

@@ -95,6 +95,7 @@ const jsonLd = {
       "@id": "https://www.brandexmarketing.in/#organization",
       name: "BrandEx Media",
       url: "https://www.brandexmarketing.in",
+      image: "https://www.brandexmarketing.in/brandex_media_logo.png",
       logo: "https://www.brandexmarketing.in/brandex_media_logo.png",
       description:
         "BrandEx Media is a digital marketing and content creation agency in Visakhapatnam, Andhra Pradesh, specialising in short reels, social media marketing, performance campaigns, branding and commercial video production.",

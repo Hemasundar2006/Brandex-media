@@ -293,11 +293,11 @@ export default function Work() {
                   {flagshipProject.video ? (
                     <video
                       src={flagshipProject.video}
-                      autoPlay
                       muted
-                      loop
                       playsInline
-                      preload="metadata"
+                      preload="none"
+                      controls
+                      poster="/brandex_media_content_creation.webp"
                       className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out z-10"
                     />
                   ) : (
@@ -386,11 +386,11 @@ export default function Work() {
                         <div className="relative w-full h-full bg-black overflow-hidden">
                           <video
                             src={project.video}
-                            autoPlay
                             muted
-                            loop
                             playsInline
-                            preload="metadata"
+                            preload="none"
+                            controls
+                            poster="/brandex_media_content_creation.webp"
                             className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out z-10"
                           />
                           <div className="absolute top-4 right-4 p-2.5 rounded-full bg-background-outer/80 backdrop-blur-md border border-white/20 text-brand-accent shadow-lg z-20">

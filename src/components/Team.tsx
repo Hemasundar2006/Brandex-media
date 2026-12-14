@@ -49,6 +49,78 @@ export default function Team() {
   return (
     <section className="w-full py-14 sm:py-20 bg-[#070A07] relative overflow-hidden border-t border-white/10" id="team">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div className="mb-12 sm:mb-16">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: "-80px" }}
+            transition={{ duration: 0.65 }}
+            className="mb-8 sm:mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
+          >
+            <div>
+              <span className="section-kicker">The people behind the work</span>
+              <h2 className="mt-4 max-w-4xl font-oswald text-5xl sm:text-6xl lg:text-8xl font-bold uppercase tracking-[-0.055em] leading-[0.9] text-white">
+                Behind <span className="text-brand-accent">BrandEx Media</span>
+              </h2>
+            </div>
+            <p className="max-w-sm text-sm sm:text-base leading-7 text-white/55">
+              The founders and creative team building every BrandEx idea, campaign and production together.
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-12 items-end gap-4 sm:gap-6">
+            <motion.figure
+              initial={{ opacity: 0, x: -24 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
+              className="group relative lg:col-span-5 aspect-[4/5] overflow-hidden rounded-2xl sm:rounded-[2rem] border border-white/10 bg-white/5"
+            >
+              <Image
+                src="/brandex-founders-event.jpg"
+                alt="BrandEx Media founders together at a BrandEx event"
+                title="The founders behind BrandEx Media"
+                fill
+                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                sizes="(max-width: 1024px) 100vw, 42vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-7">
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-accent">01 / Founders</span>
+                  <p className="mt-1 font-oswald text-2xl sm:text-3xl font-bold uppercase text-white">Leading the vision</p>
+                </div>
+                <span className="hidden sm:block text-[10px] uppercase tracking-[0.18em] text-white/50">BrandEx Media</span>
+              </figcaption>
+            </motion.figure>
+
+            <motion.figure
+              initial={{ opacity: 0, x: 24 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true, margin: "-80px" }}
+              transition={{ duration: 0.75, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+              className="group relative lg:col-span-7 aspect-[16/10] overflow-hidden rounded-2xl sm:rounded-[2rem] border border-white/10 bg-white/5"
+            >
+              <Image
+                src="/brandex-team-event.jpg"
+                alt="BrandEx Media creative team together at a BrandEx event"
+                title="The creative team behind BrandEx Media"
+                fill
+                className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.025]"
+                sizes="(max-width: 1024px) 100vw, 58vw"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5 sm:p-7">
+                <div>
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-accent">02 / The team</span>
+                  <p className="mt-1 font-oswald text-2xl sm:text-3xl font-bold uppercase text-white">Making ideas happen</p>
+                </div>
+                <span className="hidden sm:block text-[10px] uppercase tracking-[0.18em] text-white/50">Creative · Strategy · Production</span>
+              </figcaption>
+            </motion.figure>
+          </div>
+        </div>
+
         {/* Large Editorial Founder Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {founders.map((founder, i) => (
@@ -115,7 +187,7 @@ export default function Team() {
                   </a>
                   <a
                     href="https://wa.me/919010205771"
-                  title={`Connect with ${founder.name} through BrandEx Media`}
+                    title={`Connect with ${founder.name} through BrandEx Media`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="ml-auto inline-flex items-center gap-1 text-xs font-oswald uppercase tracking-widest text-brand-accent font-bold hover:text-white transition-colors"

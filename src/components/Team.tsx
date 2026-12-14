@@ -78,8 +78,8 @@ export default function Team() {
             >
               <Image
                 src="/brandex-founders-event.jpg"
-                alt="BrandEx Media founders together at a BrandEx event"
-                title="The founders behind BrandEx Media"
+                alt="BrandEx_Media_founders_together_at_a_BrandEx_event"
+                title="The_founders_behind_BrandEx_Media"
                 fill
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                 sizes="(max-width: 1024px) 100vw, 42vw"
@@ -103,8 +103,8 @@ export default function Team() {
             >
               <Image
                 src="/brandex-team-event.jpg"
-                alt="BrandEx Media creative team together at a BrandEx event"
-                title="The creative team behind BrandEx Media"
+                alt="BrandEx_Media_creative_team_together_at_a_BrandEx_event"
+                title="The_creative_team_behind_BrandEx_Media"
                 fill
                 className="object-cover object-center transition-transform duration-700 ease-out group-hover:scale-[1.025]"
                 sizes="(max-width: 1024px) 100vw, 58vw"
@@ -136,8 +136,8 @@ export default function Team() {
               <div className="relative w-56 h-64 sm:w-52 sm:h-72 lg:w-60 lg:h-80 rounded-3xl overflow-hidden flex-shrink-0 shadow-2xl bg-white/5 border border-white/10">
                 <Image
                   src={founder.image}
-                  alt={`${founder.name}, ${founder.role} at BrandEx Media`}
-                  title={`${founder.name} — ${founder.role}`}
+                  alt={`${founder.name}_${founder.role}_at_BrandEx_Media`.replaceAll(" ", "_")}
+                  title={`${founder.name}_${founder.role}`.replaceAll(" ", "_")}
                   fill
                   className="object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 ease-out"
                   sizes="300px"

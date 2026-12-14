@@ -17,7 +17,7 @@ export default function InsightsPage() {
       title: "Why High-End Visuals Are the Highest ROI Investment in 2026",
       summary:
         "In an automated world of commoditized content, human-directed cinematic quality signals instant brand prestige, commanding higher customer lifetime value.",
-      image: "/Screenshot 2026-07-15 223705.png",
+      image: "/brandex_media_content_creation.webp",
       date: "Sep 2026",
       readTime: "5 min read",
     },
@@ -27,7 +27,7 @@ export default function InsightsPage() {
       title: "Short-Form Video Mastery: Building Retention in Under 30 Seconds",
       summary:
         "How modern brands leverage vertical hook architecture, audio cues, and seamless pacing to dominate social algorithms and turn scrollers into buyers.",
-      image: "/Screenshot 2026-07-15 223720.png",
+      image: "/brandex_media_short_reels.webp",
       date: "Aug 2026",
       readTime: "4 min read",
     },
@@ -37,7 +37,7 @@ export default function InsightsPage() {
       title: "The Single Creative Partner Advantage: Why Fragmented Agencies Fail",
       summary:
         "Why unifying strategy, video production, web architecture, and digital advertising under one roof eliminates handoff friction and multiplies results.",
-      image: "/IMG_2201.JPG.jpeg",
+      image: "/brandex_media_product_photography.webp",
       date: "Aug 2026",
       readTime: "6 min read",
     },
@@ -47,7 +47,7 @@ export default function InsightsPage() {
       title: "Crafting an Unforgettable Brand Identity in Saturated Markets",
       summary:
         "The psychological principles behind distinctive visual assets, color memorability, and how to construct a brand book that scales across global media.",
-      image: "/IMG_1710.PNG",
+      image: "/brandex_media_brand_identity.webp",
       date: "Jul 2026",
       readTime: "5 min read",
     },
@@ -57,7 +57,7 @@ export default function InsightsPage() {
       title: "Performance Creative: The New Variable in Meta Advertising",
       summary:
         "Why media-buying hacks are dead and how creative velocity—testing diverse video hooks and high-contrast visuals—drives 90% of paid ad scale.",
-      image: "/Screenshot 2026-07-15 223711.png",
+      image: "/brandex_media_product_styling.webp",
       date: "Jul 2026",
       readTime: "4 min read",
     },
@@ -67,7 +67,7 @@ export default function InsightsPage() {
       title: "Modern Web Architectures: Why Speed Is Your Biggest Conversion Driver",
       summary:
         "How sub-second load times and fluid micro-interactions reduce bounce rates by 40% and build immediate buyer trust.",
-      image: "/IMG_7020.PNG",
+      image: "/brandex_media_web_development.webp",
       date: "Jun 2026",
       readTime: "5 min read",
     },

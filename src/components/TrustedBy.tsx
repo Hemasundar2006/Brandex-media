@@ -5,16 +5,16 @@ import Image from "next/image";
 
 export default function TrustedBy() {
   const brandLogos = [
-    { src: "/Screenshot 2026-07-09 010405.png", name: "BrandEx Media client brand logo 1" },
-    { src: "/Screenshot 2026-07-09 010419.png", name: "BrandEx Media client brand logo 2" },
-    { src: "/Screenshot 2026-07-09 010425.png", name: "BrandEx Media client brand logo 3" },
-    { src: "/Screenshot 2026-07-09 010441.png", name: "BrandEx Media client brand logo 4" },
-    { src: "/Screenshot 2026-07-09 010448.png", name: "BrandEx Media client brand logo 5" },
-    { src: "/Screenshot 2026-07-09 010528.png", name: "BrandEx Media client brand logo 6" },
-    { src: "/Screenshot 2026-07-09 010539.png", name: "BrandEx Media client brand logo 7" },
-    { src: "/Screenshot 2026-07-09 010556.png", name: "BrandEx Media client brand logo 8" },
-    { src: "/Screenshot 2026-07-09 010711.png", name: "BrandEx Media client brand logo 9" },
-    { src: "/Screenshot 2026-07-09 010722.png", name: "BrandEx Media client brand logo 10" },
+    { src: "/brandex_media_client_logo_01.png", name: "BrandEx Media client brand logo 1" },
+    { src: "/brandex_media_client_logo_02.png", name: "BrandEx Media client brand logo 2" },
+    { src: "/brandex_media_client_logo_03.png", name: "BrandEx Media client brand logo 3" },
+    { src: "/brandex_media_client_logo_04.png", name: "BrandEx Media client brand logo 4" },
+    { src: "/brandex_media_client_logo_05.png", name: "BrandEx Media client brand logo 5" },
+    { src: "/brandex_media_client_logo_06.png", name: "BrandEx Media client brand logo 6" },
+    { src: "/brandex_media_client_logo_07.png", name: "BrandEx Media client brand logo 7" },
+    { src: "/brandex_media_client_logo_08.png", name: "BrandEx Media client brand logo 8" },
+    { src: "/brandex_media_client_logo_09.png", name: "BrandEx Media client brand logo 9" },
+    { src: "/brandex_media_client_logo_10.png", name: "BrandEx Media client brand logo 10" },
   ];
 
   return (

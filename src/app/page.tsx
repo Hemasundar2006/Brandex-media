@@ -1,4 +1,3 @@
-import Preloader from "@/components/Preloader";
 import Hero from "@/components/Hero";
 import IntroStatement from "@/components/IntroStatement";
 import Services from "@/components/Services";
@@ -13,6 +12,7 @@ import InsightsPreview from "@/components/InsightsPreview";
 import ContactForm from "@/components/ContactForm";
 import { MapPin, Mail, Phone } from "lucide-react";
 import type { Metadata } from "next";
+import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "Digital Marketing Agency in Andhra Pradesh, India",
@@ -40,8 +40,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main id="main-content" className="w-full overflow-x-hidden">
-      <Preloader />
-
       {/* 1. Cinematic Hero Section */}
       <Hero />
 
@@ -54,9 +52,9 @@ export default function Home() {
           <span className="section-kicker">From the studio</span>
           <p>Ideas made visible.<br /><em>Brands made memorable.</em></p>
         </div>
-        <div className="editorial-image-band__image editorial-image-band__image--one"><img src="/IMG_2201.JPG.jpeg" alt="Styled beverage product photography from a BrandEx studio shoot" title="BrandEx Media product content creation shoot" /></div>
-        <div className="editorial-image-band__image editorial-image-band__image--two"><img src="/Screenshot 2026-07-15 223727.png" alt="Lifestyle campaign visual produced by BrandEx Media" title="BrandEx Media lifestyle marketing campaign" /></div>
-        <div className="editorial-image-band__image editorial-image-band__image--three"><img src="/IMG_1895.JPG.jpeg" alt="Behind the scenes of a cinematic studio lighting setup" title="Behind the scenes at BrandEx Media production studio" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--one"><Image src="/brandex_media_product_photography.webp" alt="Styled_beverage_product_photography_by_BrandEx_Media" title="BrandEx_Media_product_content_creation_shoot" fill sizes="(max-width: 768px) 100vw, 390px" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--two"><Image src="/brandex_media_lifestyle_campaign.webp" alt="Lifestyle_campaign_visual_by_BrandEx_Media" title="BrandEx_Media_lifestyle_marketing_campaign" fill sizes="(max-width: 768px) 50vw, 330px" /></div>
+        <div className="editorial-image-band__image editorial-image-band__image--three"><Image src="/brandex_media_studio_production.webp" alt="Cinematic_studio_production_by_BrandEx_Media" title="BrandEx_Media_production_studio" fill sizes="(max-width: 768px) 50vw, 230px" /></div>
         <span className="editorial-image-band__index">01 — 03 &nbsp; Selected frames</span>
       </section>
 

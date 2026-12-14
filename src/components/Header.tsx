@@ -79,7 +79,7 @@ export default function Header() {
           <Link href="/" title="BrandEx Media Home" className="inline-flex flex-col items-end group cursor-pointer">
             <div className="relative w-28 h-7 md:w-32 md:h-8 flex items-center">
               <Image
-                src="/IMG_6459.PNG"
+                src="/brandex_media_logo.png"
                 alt="BrandEx Media"
                 title="BrandEx Media digital marketing agency"
                 fill

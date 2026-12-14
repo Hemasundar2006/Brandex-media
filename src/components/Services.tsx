@@ -17,7 +17,7 @@ export default function Services() {
       title: "Content Creation",
       tagline: "Visual storytelling engineered to stop the scroll and captivate attention.",
       deliverables: ["High-Impact Brand Shoots", "Viral Cinematic Reel Making", "3D & Motion Posters", "Product Styling & Visual Sets"],
-      previewImage: "/Screenshot 2026-07-15 223705.png",
+      previewImage: "/brandex_media_content_creation.webp",
     },
     {
       num: "02",
@@ -25,7 +25,7 @@ export default function Services() {
       title: "Social Media",
       tagline: "Full-scale channel management and audience acquisition strategies.",
       deliverables: ["Daily Algorithmic Engagement", "Meta Ad Running & Retargeting", "Profile Grid Architecture", "Organic Community Growth"],
-      previewImage: "/Screenshot 2026-07-15 223720.png",
+      previewImage: "/brandex_media_short_reels.webp",
     },
     {
       num: "03",
@@ -33,7 +33,7 @@ export default function Services() {
       title: "Branding & Identity",
       tagline: "Crafting iconic visual languages that elevate market authority.",
       deliverables: ["Brand Identity & Visual System", "High-Converting Brand Creatives", "Typography & Color Architecture", "Comprehensive Brand Guidelines"],
-      previewImage: "/IMG_1710.PNG",
+      previewImage: "/brandex_media_brand_identity.webp",
     },
     {
       num: "04",
@@ -41,7 +41,7 @@ export default function Services() {
       title: "Digital Marketing",
       tagline: "Data-driven performance campaigns that generate measurable revenue.",
       deliverables: ["Full Meta & Google Ads Execution", "Audience Funnel Optimization", "Conversion Rate Optimization", "Transparent ROI Reporting"],
-      previewImage: "/IMG_2201.JPG.jpeg",
+      previewImage: "/brandex_media_product_photography.webp",
     },
     {
       num: "05",
@@ -49,7 +49,7 @@ export default function Services() {
       title: "Influencer Marketing",
       tagline: "Connecting your brand with authentic creators who drive sales.",
       deliverables: ["Tiered Creator Curation", "Influencer Account Management", "Campaign Creative Direction", "Tracking & Attribution Analytics"],
-      previewImage: "/IMG_5385.PNG",
+      previewImage: "/brandex_media_social_media.webp",
     },
     {
       num: "06",
@@ -65,7 +65,7 @@ export default function Services() {
       title: "Production",
       tagline: "Full-scale studio and location cinematography with professional equipment.",
       deliverables: ["Lifestyle & Model Shoots", "Commercial Video Advertisements", "Cinematic Brand Showreels", "Professional Color Grading & Audio"],
-      previewImage: "/Screenshot 2026-07-15 223727.png",
+      previewImage: "/brandex_media_lifestyle_campaign.webp",
     },
   ];
 

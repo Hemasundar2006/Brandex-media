@@ -31,7 +31,7 @@ export default function Preloader() {
         transition={{ duration: 0.4, ease: "easeOut" }}
       >
         <img 
-          src="/IMG_6459.PNG" 
+          src="/brandex_media_logo.png" 
           alt="BrandEx Media" 
           title="BrandEx Media creative and digital marketing agency"
           className="absolute inset-0 w-full h-full object-contain opacity-100 z-10" 

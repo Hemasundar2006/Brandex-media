@@ -24,7 +24,7 @@ const articlesData: Record<string, ArticleData> = {
     readTime: "5 min read",
     author: "Pradeep Lenka",
     authorRole: "Founder & Director, BrandEx Media",
-    image: "/Screenshot 2026-07-15 223705.png",
+    image: "/brandex_media_content_creation.webp",
     intro:
       "In an era where generative tools can output thousands of generic graphic templates in seconds, the market value of average creative has plummeted to zero. Today, true commercial leverage lies in intentional, cinema-grade human craft.",
     paragraphs: [
@@ -45,7 +45,7 @@ const articlesData: Record<string, ArticleData> = {
     readTime: "4 min read",
     author: "Mahesh Arjilli",
     authorRole: "Founder & Director, BrandEx Media",
-    image: "/Screenshot 2026-07-15 223720.png",
+    image: "/brandex_media_short_reels.webp",
     intro:
       "The algorithms of 2026 are ruthless: if your vertical video fails to grip viewers within the first 1.5 seconds, the platform ceases distribution. Here is how BrandEx engineers vertical content that dominates retention curves.",
     paragraphs: [
@@ -66,7 +66,7 @@ const articlesData: Record<string, ArticleData> = {
     readTime: "6 min read",
     author: "Pradeep Lenka",
     authorRole: "Founder & Director, BrandEx Media",
-    image: "/IMG_2201.JPG.jpeg",
+    image: "/brandex_media_product_photography.webp",
     intro:
       "Most growing brands suffer from vendor fragmentation: one freelancer for video, a separate agency for ads, another studio for branding, and an offshore team for web development. The result is chronic miscommunication, dilution of brand voice, and wasted budget.",
     paragraphs: [

@@ -30,7 +30,7 @@ const mainPillars = [
     title: "Digital Marketing",
     subtitle: "Growth & ROI",
     desc: "Data-driven Meta & Google Ads execution, audience funnel optimization, and transparent ROI reporting.",
-    image: "/IMG_2201.JPG.jpeg",
+    image: "/brandex_media_product_photography.webp",
   },
   {
     num: "02",
@@ -38,7 +38,7 @@ const mainPillars = [
     title: "Event Management",
     subtitle: "Live & Launches",
     desc: "End-to-end brand launches, creator summits, stage production, and live event coverage.",
-    image: "/Screenshot 2026-07-15 223727.png",
+    image: "/brandex_media_lifestyle_campaign.webp",
   },
   {
     num: "03",
@@ -46,7 +46,7 @@ const mainPillars = [
     title: "Production Studio",
     subtitle: "Cinema Gear",
     desc: "Full-scale studio and location cinematography—lifestyle & model shoots, commercial ads, and color grading.",
-    image: "/Screenshot 2026-07-15 223705.png",
+    image: "/brandex_media_content_creation.webp",
   },
 ];
 
@@ -68,16 +68,16 @@ const allBookingServices = [
 ];
 
 const brandLogos = [
-  { src: "/Screenshot 2026-07-09 010405.png", name: "Brand Partner 01" },
-  { src: "/Screenshot 2026-07-09 010419.png", name: "Brand Partner 02" },
-  { src: "/Screenshot 2026-07-09 010425.png", name: "Brand Partner 03" },
-  { src: "/Screenshot 2026-07-09 010441.png", name: "Brand Partner 04" },
-  { src: "/Screenshot 2026-07-09 010448.png", name: "Brand Partner 05" },
-  { src: "/Screenshot 2026-07-09 010528.png", name: "Brand Partner 06" },
-  { src: "/Screenshot 2026-07-09 010539.png", name: "Brand Partner 07" },
-  { src: "/Screenshot 2026-07-09 010556.png", name: "Brand Partner 08" },
-  { src: "/Screenshot 2026-07-09 010711.png", name: "Brand Partner 09" },
-  { src: "/Screenshot 2026-07-09 010722.png", name: "Brand Partner 10" },
+  { src: "/brandex_media_client_logo_01.png", name: "Brand Partner 01" },
+  { src: "/brandex_media_client_logo_02.png", name: "Brand Partner 02" },
+  { src: "/brandex_media_client_logo_03.png", name: "Brand Partner 03" },
+  { src: "/brandex_media_client_logo_04.png", name: "Brand Partner 04" },
+  { src: "/brandex_media_client_logo_05.png", name: "Brand Partner 05" },
+  { src: "/brandex_media_client_logo_06.png", name: "Brand Partner 06" },
+  { src: "/brandex_media_client_logo_07.png", name: "Brand Partner 07" },
+  { src: "/brandex_media_client_logo_08.png", name: "Brand Partner 08" },
+  { src: "/brandex_media_client_logo_09.png", name: "Brand Partner 09" },
+  { src: "/brandex_media_client_logo_10.png", name: "Brand Partner 10" },
 ];
 
 type WorkFilter = "ALL" | "CREATORS" | "PRODUCTION" | "BRANDING";
@@ -121,7 +121,7 @@ const portfolioWorks: {
     category: "PRODUCTION",
     subtitle: "BrandEx Production Studio",
     desc: "High-octane commercial cinematography, sound design, and narrative brand storytelling.",
-    video: "/IMG_0785.MP4",
+    video: "/brandex_media_commercial_showreel.mp4",
     metric: "Cinema Showreel",
     href: "/portfolio/showreel-commercial",
   },
@@ -130,7 +130,7 @@ const portfolioWorks: {
     category: "PRODUCTION",
     subtitle: "Luxury Consumer Brand",
     desc: "Macro studio cinematography and precision directional lighting highlighting tactile physical luxury.",
-    image: "/Screenshot 2026-07-15 223711.png",
+    image: "/brandex_media_product_styling.webp",
     metric: "3.2M+ Organic Reach",
     href: "/portfolio/product-shoot",
   },
@@ -139,7 +139,7 @@ const portfolioWorks: {
     category: "BRANDING",
     subtitle: "BrandEx Campaign Series",
     desc: "High-contrast graphic architecture designed to command immediate attention and category authority.",
-    image: "/Screenshot 2026-07-15 223705.png",
+    image: "/brandex_media_content_creation.webp",
     metric: "+180% Engagement",
     href: "/portfolio/premium-posters",
   },
@@ -148,7 +148,7 @@ const portfolioWorks: {
     category: "BRANDING",
     subtitle: "BrandEx Web Engineering",
     desc: "Sub-second load times, fluid micro-interactions, and conversion-optimized visual architecture.",
-    image: "/IMG_7020.PNG",
+    image: "/brandex_media_web_development.webp",
     metric: "100 Performance",
     href: "/portfolio/custom-web-platform",
   },
@@ -480,7 +480,7 @@ export default function PortfolioShowcase() {
             <div className="pt-6 mt-8 border-t border-white/10 flex items-center justify-between gap-4">
               <div className="relative w-28 h-8">
                 <Image
-                  src="/IMG_6459.PNG"
+                  src="/brandex_media_logo.png"
                   alt="BrandEx Media Logo"
                   fill
                   className="object-contain object-left"
@@ -752,7 +752,7 @@ export default function PortfolioShowcase() {
                       <>
                         <video
                           src={item.video}
-                          poster="/Screenshot 2026-07-15 223705.png"
+                          poster="/brandex_media_content_creation.webp"
                           preload="none"
                           controls
                           playsInline
@@ -762,7 +762,7 @@ export default function PortfolioShowcase() {
                       </>
                     ) : (
                       <Image
-                        src={item.image || "/IMG_2201.JPG.jpeg"}
+                        src={item.image || "/brandex_media_product_photography.webp"}
                         alt={item.title}
                         fill
                         quality={65}

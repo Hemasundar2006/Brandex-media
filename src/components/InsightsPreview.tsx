@@ -13,7 +13,7 @@ export default function InsightsPreview() {
       title: "Why High-End Visuals Are the Highest ROI Investment in 2026",
       summary:
         "In an automated world of average content, human-directed cinematic quality signals instant brand prestige, commanding higher customer lifetime value.",
-      image: "/Screenshot 2026-07-15 223705.png",
+      image: "/brandex_media_content_creation.webp",
       date: "Sep 2026",
       readTime: "5 min read",
     },
@@ -23,7 +23,7 @@ export default function InsightsPreview() {
       title: "Short-Form Video Mastery: Building Retention in Under 30 Seconds",
       summary:
         "How modern brands leverage vertical hook architecture, audio cues, and seamless pacing to dominate social algorithms and turn scrollers into buyers.",
-      image: "/Screenshot 2026-07-15 223720.png",
+      image: "/brandex_media_short_reels.webp",
       date: "Aug 2026",
       readTime: "4 min read",
     },
@@ -33,7 +33,7 @@ export default function InsightsPreview() {
       title: "The Single Creative Partner Advantage: Why Fragmented Agencies Fail",
       summary:
         "Why unifying strategy, video production, web architecture, and digital advertising under one roof eliminates handoff friction and multiplies results.",
-      image: "/IMG_2201.JPG.jpeg",
+      image: "/brandex_media_product_photography.webp",
       date: "Aug 2026",
       readTime: "6 min read",
     },

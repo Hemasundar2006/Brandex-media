@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     siteName: "BrandEx Media",
     images: [
       {
-        url: "/IMG_6459.PNG",
+        url: "/brandex_media_logo.png",
         width: 1200,
         height: 630,
         alt: "BrandEx Media Logo & Creative Showcase",
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing Agency in Andhra Pradesh | BrandEx Media",
     description: "Content creation, short reels and measurable digital marketing for ambitious brands across India.",
-    images: ["/IMG_6459.PNG"],
+    images: ["/brandex_media_logo.png"],
   },
   robots: {
     index: true,
@@ -95,7 +95,7 @@ const jsonLd = {
       "@id": "https://www.brandexmarketing.in/#organization",
       name: "BrandEx Media",
       url: "https://www.brandexmarketing.in",
-      logo: "https://www.brandexmarketing.in/IMG_6459.PNG",
+      logo: "https://www.brandexmarketing.in/brandex_media_logo.png",
       description:
         "BrandEx Media is a digital marketing and content creation agency in Visakhapatnam, Andhra Pradesh, specialising in short reels, social media marketing, performance campaigns, branding and commercial video production.",
       slogan: "We make brands impossible to ignore.",
@@ -180,17 +180,6 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        {/* Google Tag Manager */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-P2VCWVSV');`,
-          }}
-        />
-        {/* End Google Tag Manager */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -212,32 +201,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         {/* End Google Tag Manager (noscript) */}
 
         <CustomCursor />
-        {/* Google tag (gtag.js) */}
+        <Script id="google-tag-manager" strategy="lazyOnload">
+          {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-P2VCWVSV');`}
+        </Script>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=AW-18435565332"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="google-tag-aw-18435565332" strategy="afterInteractive">
+        <Script id="google-tags-brandex" strategy="lazyOnload">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-
             gtag('config', 'AW-18435565332');
-          `}
-        </Script>
-
-        {/* Google tag (gtag.js) - Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-TVGCM10V91"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics-tvgcm10v91" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
             gtag('config', 'G-TVGCM10V91');
           `}
         </Script>

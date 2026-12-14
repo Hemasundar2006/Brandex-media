@@ -27,8 +27,7 @@ export default function Hero() {
     show: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.12,
-        delayChildren: 0.4,
+        staggerChildren: 0.06,
       },
     },
   };
@@ -38,7 +37,7 @@ export default function Hero() {
     show: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] },
+      transition: { duration: 0.45, ease: [0.16, 1, 0.3, 1] },
     },
   };
 
@@ -64,7 +63,7 @@ export default function Hero() {
         className="absolute inset-0 z-0 origin-top pointer-events-none"
       >
         <video
-          src="/From Klickpin.com- Chic air fryer dinner recipes that make everyday moments look more intentional memorable and beautifully styled for women who l.mp4#t=0,7"
+          src="/brandex_media_hero_video.mp4#t=0,7"
           autoPlay
           muted
           loop

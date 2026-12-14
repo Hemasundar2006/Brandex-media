@@ -8,7 +8,7 @@ export const contentType = "image/png";
 
 export default async function Image() {
   const [logo, portrait] = await Promise.all([
-    readFile(join(process.cwd(), "public", "IMG_6459.PNG")),
+    readFile(join(process.cwd(), "public", "brandex_media_logo.png")),
     readFile(join(process.cwd(), "public", "brandex-hero-portrait.png")),
   ]);
 

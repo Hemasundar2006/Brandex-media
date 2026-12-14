@@ -40,7 +40,7 @@ export default function Team() {
       role: "Founder & Director",
       specialty: "Cinematography & Creative Direction",
       bio: "Cinematic filmmaker translating complex concepts into memorable, authentic visual narratives. Mahesh oversees studio and on-location production, leading camera choreography, high-fashion model shoots, lighting design, and post-production color grading.",
-      image: "/Screenshot 2026-07-09 011158.png",
+      image: "/brandex_media_mahesh_arjilli.webp",
       linkedin: "https://www.linkedin.com/company/brandex-media",
       instagram: "https://www.instagram.com/brand_exmedia/",
     },
@@ -77,7 +77,7 @@ export default function Team() {
               className="group relative lg:col-span-5 aspect-[4/5] overflow-hidden rounded-2xl sm:rounded-[2rem] border border-white/10 bg-white/5"
             >
               <Image
-                src="/brandex-founders-event.jpg"
+                src="/brandex_media_founders_event.webp"
                 alt="BrandEx_Media_founders_together_at_a_BrandEx_event"
                 title="The_founders_behind_BrandEx_Media"
                 fill
@@ -102,7 +102,7 @@ export default function Team() {
               className="group relative lg:col-span-7 aspect-[16/10] overflow-hidden rounded-2xl sm:rounded-[2rem] border border-white/10 bg-white/5"
             >
               <Image
-                src="/brandex-team-event.jpg"
+                src="/brandex_media_team_event.webp"
                 alt="BrandEx_Media_creative_team_together_at_a_BrandEx_event"
                 title="The_creative_team_behind_BrandEx_Media"
                 fill

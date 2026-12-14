@@ -58,7 +58,7 @@ export default function Footer() {
               <Link href="/" title="BrandEx Media home" className="inline-block mb-6">
                 <div className="relative w-40 h-11">
                   <Image
-                    src="/IMG_6459.PNG"
+                    src="/brandex_media_logo.png"
                     alt="BrandEx Media"
                     title="BrandEx Media digital marketing agency in Andhra Pradesh"
                     fill

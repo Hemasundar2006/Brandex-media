@@ -46,7 +46,7 @@ export default function Work() {
       categoryLabel: "Short-Form Video",
       client: "Creator Campaign",
       tagline: "High-retention vertical video engineered specifically for algorithm-driven organic reach.",
-      video: "/influencers/SnapInsta.to_AQNPBluqfP_MpYBvZhQFxrRCCR1ya92s2DiohL_nHfuu1pqgNPonkr_CuAqJCs6cUlnhyzsGzVgovZ9MLb2pEzKsZ5XZ3VoFpH86x6g.mp4",
+      video: "/influencers/brandex_media_creator_viral_spotlight.mp4",
       externalLink: "https://www.instagram.com/pareshaan_boys__/",
       results: "Viral Showcase",
     },
@@ -58,7 +58,7 @@ export default function Work() {
       categoryLabel: "Branding & Art Direction",
       client: "BrandEx Campaign Series",
       tagline: "High-contrast graphic architecture designed to command immediate attention and elevate category authority.",
-      image: "/Screenshot 2026-07-15 223705.png",
+      image: "/brandex_media_content_creation.webp",
       featured: true,
       results: "+180% Engagement Growth",
     },
@@ -70,7 +70,7 @@ export default function Work() {
       categoryLabel: "Commercial Photography",
       client: "Luxury Consumer Brand",
       tagline: "Macro studio cinematography and precision directional lighting highlighting tactile physical luxury.",
-      image: "/Screenshot 2026-07-15 223711.png",
+      image: "/brandex_media_product_styling.webp",
       results: "3.2M+ Organic Reach",
     },
     {
@@ -81,7 +81,7 @@ export default function Work() {
       categoryLabel: "Cinematic Production",
       client: "BrandEx Media Studio",
       tagline: "High-octane commercial cinematography, sound design, and narrative brand storytelling.",
-      video: "/IMG_0785.MP4",
+      video: "/brandex_media_commercial_showreel.mp4",
       results: "Viral Showcase",
     },
     {
@@ -92,7 +92,7 @@ export default function Work() {
       categoryLabel: "Short-Form Video",
       client: "Modern D2C Brands",
       tagline: "High-retention vertical video engineered specifically for algorithm-driven organic reach.",
-      image: "/Screenshot 2026-07-15 223720.png",
+      image: "/brandex_media_short_reels.webp",
       results: "5M+ Video Views",
     },
     {
@@ -103,7 +103,7 @@ export default function Work() {
       categoryLabel: "Fashion & Lifestyle",
       client: "Apparel & Brand Campaign",
       tagline: "Capturing authentic identity and aspiration through bespoke art-directed fashion sets.",
-      image: "/Screenshot 2026-07-15 223727.png",
+      image: "/brandex_media_lifestyle_campaign.webp",
       results: "42% Lead Growth",
     },
     {
@@ -114,7 +114,7 @@ export default function Work() {
       categoryLabel: "Identity System",
       client: "Fintech & Retail Venture",
       tagline: "A unified typographic and visual design system built to scale across omnichannel touchpoints.",
-      image: "/IMG_1710.PNG",
+      image: "/brandex_media_brand_identity.webp",
       results: "Complete Rebrand",
     },
     {
@@ -125,7 +125,7 @@ export default function Work() {
       categoryLabel: "Performance Marketing",
       client: "E-Commerce Partners",
       tagline: "High-ROI advertising funnels paired with creative retargeting and real-time conversion tracking.",
-      image: "/IMG_2201.JPG.jpeg",
+      image: "/brandex_media_product_photography.webp",
       results: "3.8x ROAS",
     },
     {
@@ -148,7 +148,7 @@ export default function Work() {
       categoryLabel: "Digital Systems & Web",
       client: "BrandEx Digital Experience",
       tagline: "Sub-second load times, fluid micro-interactions, and conversion-optimized visual architecture.",
-      image: "/IMG_7020.PNG",
+      image: "/brandex_media_web_development.webp",
       results: "100 Performance Score",
     },
     {
@@ -291,31 +291,21 @@ export default function Work() {
                 {/* Background Media with Cinematic Gradient */}
                 <div className="absolute inset-0 z-0 bg-black">
                   {flagshipProject.video ? (
-                    <>
-                      <video
-                        src={flagshipProject.video}
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        className="absolute inset-0 w-full h-full object-cover blur-2xl opacity-40 scale-110"
-                      />
-                      <video
-                        src={flagshipProject.video}
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        className="relative w-full h-full object-contain scale-[1.15] group-hover:scale-[1.20] transition-transform duration-700 ease-out z-10"
-                      />
-                    </>
+                    <video
+                      src={flagshipProject.video}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      preload="metadata"
+                      className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out z-10"
+                    />
                   ) : (
                     <Image
-                      src={flagshipProject.image || "/Screenshot 2026-07-15 223705.png"}
+                      src={flagshipProject.image || "/brandex_media_content_creation.webp"}
                       alt={`${flagshipProject.title} campaign by BrandEx Media`}
                       title={`${flagshipProject.title} case study`}
                       fill
-                      priority
                       className={`object-cover ${flagshipProject.imagePosition || "object-top"} group-hover:scale-105 transition-transform duration-700 ease-out`}
                       sizes="(max-width: 1280px) 100vw, 1280px"
                     />
@@ -400,15 +390,8 @@ export default function Work() {
                             muted
                             loop
                             playsInline
-                            className="absolute inset-0 w-full h-full object-cover blur-xl opacity-40 scale-110"
-                          />
-                          <video
-                            src={project.video}
-                            autoPlay
-                            muted
-                            loop
-                            playsInline
-                            className="relative w-full h-full object-contain group-hover:scale-105 transition-transform duration-700 ease-out z-10"
+                            preload="metadata"
+                            className="relative w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out z-10"
                           />
                           <div className="absolute top-4 right-4 p-2.5 rounded-full bg-background-outer/80 backdrop-blur-md border border-white/20 text-brand-accent shadow-lg z-20">
                             <Play className="w-3.5 h-3.5 fill-brand-accent" />
@@ -417,7 +400,7 @@ export default function Work() {
                       ) : (
                         <div className="relative w-full h-full">
                           <Image
-                            src={project.image || "/Screenshot 2026-07-15 223705.png"}
+                            src={project.image || "/brandex_media_content_creation.webp"}
                             alt={`${project.title} campaign by BrandEx Media`}
                             title={`${project.title} case study`}
                             fill

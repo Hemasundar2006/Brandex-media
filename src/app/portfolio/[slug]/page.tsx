@@ -37,12 +37,12 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "2.4x", label: "Share Multiplier" },
       { metric: "100%", label: "Custom Visuals" },
     ],
-    heroImage: "/Screenshot 2026-07-15 223705.png",
+    heroImage: "/brandex_media_content_creation.webp",
     gallery: [
-      "/Screenshot 2026-07-15 223705.png",
-      "/IMG_1710.PNG",
-      "/IMG_1895.JPG.jpeg",
-      "/IMG_6459.PNG",
+      "/brandex_media_content_creation.webp",
+      "/brandex_media_brand_identity.webp",
+      "/brandex_media_studio_production.webp",
+      "/brandex_media_logo.png",
     ],
   },
   "product-shoot": {
@@ -62,12 +62,12 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "+95%", label: "Click-Through Rate" },
       { metric: "4K", label: "Cinema Master" },
     ],
-    heroImage: "/Screenshot 2026-07-15 223711.png",
+    heroImage: "/brandex_media_product_styling.webp",
     gallery: [
-      "/Screenshot 2026-07-15 223711.png",
-      "/IMG_2249.JPG.jpeg",
-      "/IMG_2250.JPG.jpeg",
-      "/IMG_2201.JPG.jpeg",
+      "/brandex_media_product_styling.webp",
+      "/brandex_media_product_shoot_frame_01.webp",
+      "/brandex_media_product_shoot_frame_02.webp",
+      "/brandex_media_product_photography.webp",
     ],
   },
   "professional-reels": {
@@ -87,12 +87,12 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "+220%", label: "Follower Growth" },
       { metric: "84%", label: "Average Retention" },
     ],
-    heroImage: "/Screenshot 2026-07-15 223720.png",
-    heroVideo: "/IMG_0785.MP4",
+    heroImage: "/brandex_media_short_reels.webp",
+    heroVideo: "/brandex_media_commercial_showreel.mp4",
     gallery: [
-      "/Screenshot 2026-07-15 223720.png",
-      "/IMG_3795.PNG",
-      "/IMG_5385.PNG",
+      "/brandex_media_short_reels.webp",
+      "/brandex_media_fashion_model.webp",
+      "/brandex_media_social_media.webp",
     ],
   },
   "model-shoots": {
@@ -112,12 +112,12 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "+150%", label: "Direct Inquiries" },
       { metric: "High-End", label: "Aesthetic Repositioning" },
     ],
-    heroImage: "/Screenshot 2026-07-15 223727.png",
+    heroImage: "/brandex_media_lifestyle_campaign.webp",
     gallery: [
-      "/Screenshot 2026-07-15 223727.png",
-      "/IMG_5385.PNG",
-      "/IMG_3769.JPG.jpeg",
-      "/IMG_6457.JPG (1).jpeg",
+      "/brandex_media_lifestyle_campaign.webp",
+      "/brandex_media_social_media.webp",
+      "/brandex_media_lifestyle_shoot_frame_01.webp",
+      "/brandex_media_lifestyle_shoot_frame_02.webp",
     ],
   },
   "creator-influencer-management": {
@@ -168,7 +168,7 @@ const caseStudies: Record<string, CaseStudy> = {
       "/influencers/music-video-brandex.jpeg",
       "/influencers/shivanna-1-6m.jpeg",
       "/influencers/creator-traditional-female.jpeg",
-      "/Screenshot 2026-07-15 223720.png",
+      "/brandex_media_short_reels.webp",
     ],
   },
   "showreel-commercial": {
@@ -185,9 +185,9 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "100+", label: "New Leads" },
       { metric: "4K", label: "Master" }
     ],
-    heroVideo: "/IMG_0785.MP4",
-    heroImage: "/Screenshot 2026-07-15 223705.png",
-    gallery: ["/Screenshot 2026-07-15 223705.png", "/IMG_1710.PNG"]
+    heroVideo: "/brandex_media_commercial_showreel.mp4",
+    heroImage: "/brandex_media_content_creation.webp",
+    gallery: ["/brandex_media_content_creation.webp", "/brandex_media_brand_identity.webp"]
   },
   "brand-identity-system": {
     slug: "brand-identity-system",
@@ -203,8 +203,8 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "Omnichannel", label: "System" },
       { metric: "+45%", label: "Brand Trust" }
     ],
-    heroImage: "/IMG_1710.PNG",
-    gallery: ["/IMG_1710.PNG", "/IMG_6459.PNG"]
+    heroImage: "/brandex_media_brand_identity.webp",
+    gallery: ["/brandex_media_brand_identity.webp", "/brandex_media_logo.png"]
   },
   "digital-marketing-growth": {
     slug: "digital-marketing-growth",
@@ -220,8 +220,8 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "-40%", label: "CAC" },
       { metric: "2.1M", label: "Tracked Sales" }
     ],
-    heroImage: "/IMG_2201.JPG.jpeg",
-    gallery: ["/IMG_2201.JPG.jpeg", "/IMG_1895.JPG.jpeg"]
+    heroImage: "/brandex_media_product_photography.webp",
+    gallery: ["/brandex_media_product_photography.webp", "/brandex_media_studio_production.webp"]
   },
   "custom-web-platform": {
     slug: "custom-web-platform",
@@ -237,8 +237,8 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "<1s", label: "Load Time" },
       { metric: "Bespoke", label: "Animations" }
     ],
-    heroImage: "/IMG_7020.PNG",
-    gallery: ["/IMG_7020.PNG", "/IMG_1710.PNG"]
+    heroImage: "/brandex_media_web_development.webp",
+    gallery: ["/brandex_media_web_development.webp", "/brandex_media_brand_identity.webp"]
   },
   "fashion-lifestyle-creator-network": {
     slug: "fashion-lifestyle-creator-network",
@@ -255,7 +255,7 @@ const caseStudies: Record<string, CaseStudy> = {
       { metric: "Sold Out", label: "Key SKUs" }
     ],
     heroImage: "/influencers/creator-fashion-male.jpeg",
-    gallery: ["/influencers/creator-fashion-male.jpeg", "/Screenshot 2026-07-15 223727.png"]
+    gallery: ["/influencers/creator-fashion-male.jpeg", "/brandex_media_lifestyle_campaign.webp"]
   },
   "ethnic-cultural-influencer-campaigns": {
     slug: "ethnic-cultural-influencer-campaigns",
@@ -369,7 +369,7 @@ export default async function PortfolioDetailPage({ params }: { params: Promise<
           ) : (
             <div className="aspect-[16/9] w-full relative">
               <Image
-                src={study.heroImage || "/IMG_6459.PNG"}
+                src={study.heroImage || "/brandex_media_logo.png"}
                 alt={study.title}
                 fill
                 priority
